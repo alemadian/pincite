@@ -1,5 +1,7 @@
 # pincite
 
+[![ci](https://github.com/alemadian/pincite/actions/workflows/ci.yml/badge.svg)](https://github.com/alemadian/pincite/actions/workflows/ci.yml) ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-4a5568) ![license](https://img.shields.io/badge/code-MIT-4a5568)
+
 RAG with eval gates on Cohere's stack. Hybrid retrieval (BM25 + Cohere Embed) fused with reciprocal rank fusion, Cohere Rerank as a second stage, and Command A+ generating answers that must carry citations to pinned sources or explicitly abstain. The corpus is a pinned, sha256-verified snapshot of Cohere's own public documentation, so every answer is checkable against its source. The pipeline is the vehicle; the point of the repo is the gates around it: accuracy, safety, and latency are measured on every eval run and CI exits nonzero on regression against a committed baseline.
 
 The name is the legal term: a pincite is the citation that points at the exact page, not just the case.
