@@ -16,7 +16,7 @@ The gates earned their keep during the build: they caught a non-retriable timeou
 
 ## Quickstart
 
-Replay mode needs no API key and no network. Fixtures under `fixtures/` serve recorded responses, and the test suite runs with sockets disabled to prove it. The full real eval suite (36 questions over the pinned corpus) replays offline from recorded live responses:
+Replay mode needs no API key and makes no network calls: fixtures under `fixtures/` serve recorded responses, and the test suite runs with sockets disabled to prove it. Dependency install is the one step that touches the network; everything after it runs fully offline. The full real eval suite (36 questions over the pinned corpus) replays offline from recorded live responses:
 
 ```
 python3.11 -m venv .venv
