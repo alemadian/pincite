@@ -1,0 +1,37 @@
+# Different Types of API Keys and Rate Limits
+
+> This page describes Cohere API rate limits for production and evaluation keys.
+
+Cohere offers two kinds of API keys: evaluation keys (free but limited in usage), and production keys (paid and much less limited in usage). You can create a trial or production key on [the API keys page](https://dashboard.cohere.com/api-keys). For more details on pricing please see our [pricing docs](https://docs.cohere.com/v2/docs/how-does-cohere-pricing-work).
+
+Prod keys work like trial keys for newer model variants such as Command A Reasoning. Please contact [sales@cohere.com](mailto:sales@cohere.com) if you intend to use those models in production.
+
+Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month.
+
+## Chat API (per model)
+
+| Model               | Trial rate limit | Production rate limit                               |
+| ------------------- | ---------------- | --------------------------------------------------- |
+| Command A+          | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |
+| Command A Reasoning | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |
+| Command A Translate | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |
+| Command A Vision    | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |
+| Command A           | 20 req / min     | 500 req / min                                       |
+| Command R+          | 20 req / min     | 500 req / min                                       |
+| Command R           | 20 req / min     | 500 req / min                                       |
+| Command R7B         | 20 req / min     | 500 req / min                                       |
+| North Mini Code     | 20 req / min     | 500 req / min                                       |
+
+## Other API Endpoints
+
+| Endpoint                                                        | Trial rate limit   | Production rate limit                               |
+| --------------------------------------------------------------- | ------------------ | --------------------------------------------------- |
+| [Audio Transcriptions](../reference/create-audio-transcription) | 5 req / min        | Contact [sales@cohere.com](mailto:sales@cohere.com) |
+| [Embed](../reference/embed)                                     | 2,000 inputs / min | 2,000 inputs / min                                  |
+| [Embed (Images)](../reference/embed)                            | 5 inputs / min     | 400 inputs / min                                    |
+| [EmbedJob](../reference/embed-jobs)                             | 5 req / min        | 50 req / min                                        |
+| [Rerank](../reference/rerank)                                   | 10 req / min       | 1,000 req / min                                     |
+| [Tokenize](../reference/tokenize)                               | 100 req / min      | 2,000 req / min                                     |
+| Default (anything not covered above)                            | 500 req / min      | 500 req / min                                       |
+
+If you have any questions or want to speak about getting a rate limit increase, reach out to [support@cohere.com](mailto:support@cohere.com).

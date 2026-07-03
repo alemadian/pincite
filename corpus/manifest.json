@@ -1,0 +1,283 @@
+{
+  "schema": "pincite-corpus-manifest/v1",
+  "created_at": "2026-07-03T18:04:37+00:00",
+  "tool": "scripts/fetch_corpus.py",
+  "attribution": "All corpus content belongs to Cohere and was snapshotted from the public pages listed below for a research and demo project. See per-document source URLs.",
+  "documents": [
+    {
+      "id": "docs-the-cohere-platform",
+      "url": "https://docs.cohere.com/docs/the-cohere-platform",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-the-cohere-platform.md",
+      "title": "An Overview of The Cohere Platform",
+      "sha256": "9d57b12b7c9ff223d2020385e6513fe30c93f9d4ef32ba971b47a1d7fc8f9616",
+      "bytes": 8912,
+      "fetched_at": "2026-07-03T18:03:27+00:00"
+    },
+    {
+      "id": "docs-models",
+      "url": "https://docs.cohere.com/docs/models",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-models.md",
+      "title": "An Overview of Cohere's Models",
+      "sha256": "3a9b852e4c3966d1bd185e0b94a23c602403eace8baed0c9625959287d16ad07",
+      "bytes": 30787,
+      "fetched_at": "2026-07-03T18:03:28+00:00"
+    },
+    {
+      "id": "docs-command-a",
+      "url": "https://docs.cohere.com/docs/command-a",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-command-a.md",
+      "title": "Command A",
+      "sha256": "e9b4437bd320af481450ef27b0ebb32e1fb212ad0b7438de93b05b27495a65fd",
+      "bytes": 3080,
+      "fetched_at": "2026-07-03T18:03:29+00:00"
+    },
+    {
+      "id": "docs-command-a-plus",
+      "url": "https://docs.cohere.com/docs/command-a-plus",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-command-a-plus.md",
+      "title": "Cohere's Command A+ Model",
+      "sha256": "df9c558d9d8af3d17ab51487719be7704b91628e7c8adaafac89134b2f7283f5",
+      "bytes": 4562,
+      "fetched_at": "2026-07-03T18:03:30+00:00"
+    },
+    {
+      "id": "docs-cohere-embed",
+      "url": "https://docs.cohere.com/docs/cohere-embed",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-cohere-embed.md",
+      "title": "Cohere's Embed Models (Details and Application)",
+      "sha256": "bcf028a76bc1aa5c8d827347823be0b272e46e85ea5fbf68fe2086ecf122c104",
+      "bytes": 7518,
+      "fetched_at": "2026-07-03T18:03:31+00:00"
+    },
+    {
+      "id": "docs-embeddings",
+      "url": "https://docs.cohere.com/docs/embeddings",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-embeddings.md",
+      "title": "Introduction to Embeddings at Cohere",
+      "sha256": "c51cae1b9d327a5a2d7df91cc11f025e4719e1147c1aa14871b358f354b15ebb",
+      "bytes": 11625,
+      "fetched_at": "2026-07-03T18:03:32+00:00"
+    },
+    {
+      "id": "docs-rerank",
+      "url": "https://docs.cohere.com/docs/rerank",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-rerank.md",
+      "title": "Cohere's Rerank Model (Details and Application)",
+      "sha256": "af26a3c7d1f8263336e467c4b98ebc5c37bf71ad8606b6c92b66349997c4d8a0",
+      "bytes": 3248,
+      "fetched_at": "2026-07-03T18:03:33+00:00"
+    },
+    {
+      "id": "docs-rerank-overview",
+      "url": "https://docs.cohere.com/docs/rerank-overview",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-rerank-overview.md",
+      "title": "An Overview of Cohere's Rerank Model",
+      "sha256": "4bc880961eb7ef986464a3e38c96d15bcc9378fc3239c08b192b8eba98d6f4b3",
+      "bytes": 13657,
+      "fetched_at": "2026-07-03T18:03:34+00:00"
+    },
+    {
+      "id": "docs-reranking-best-practices",
+      "url": "https://docs.cohere.com/docs/reranking-best-practices",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-reranking-best-practices.md",
+      "title": "Best Practices for using Rerank",
+      "sha256": "98cfc9b1f8e652e3e0fef3d02e5a866d65e6fc583278611f2ffc7bf42e261f68",
+      "bytes": 6750,
+      "fetched_at": "2026-07-03T18:03:35+00:00"
+    },
+    {
+      "id": "docs-rag",
+      "url": "https://docs.cohere.com/docs/retrieval-augmented-generation-rag",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-rag.md",
+      "title": "Retrieval Augmented Generation (RAG)",
+      "sha256": "22252d4b8273f22884cc32fbd40f215d48f552cfb41357e55150f629b05f3f95",
+      "bytes": 20327,
+      "fetched_at": "2026-07-03T18:03:36+00:00"
+    },
+    {
+      "id": "docs-rag-citations",
+      "url": "https://docs.cohere.com/docs/rag-citations",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-rag-citations.md",
+      "title": "RAG Citations",
+      "sha256": "bfbadaa9be77b39737d42ae0c8e81ba39e0b873d373fd3d95eded177f317af67",
+      "bytes": 14240,
+      "fetched_at": "2026-07-03T18:03:39+00:00"
+    },
+    {
+      "id": "docs-tool-use-overview",
+      "url": "https://docs.cohere.com/docs/tool-use-overview",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-tool-use-overview.md",
+      "title": "Basic usage of tool use (function calling)",
+      "sha256": "03484b8a2ff4935a5088403aba9e8ffc375fc37d6ed8026e01cd7c2d5d04ad4a",
+      "bytes": 24817,
+      "fetched_at": "2026-07-03T18:03:41+00:00"
+    },
+    {
+      "id": "docs-agentic-rag",
+      "url": "https://docs.cohere.com/docs/agentic-rag",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-agentic-rag.md",
+      "title": "Building Agentic RAG with Cohere",
+      "sha256": "acc4da0dcfd8fb687bfc80f5ac0996ab671e355956b6cfd8306430c47fc9f3ad",
+      "bytes": 2820,
+      "fetched_at": "2026-07-03T18:03:42+00:00"
+    },
+    {
+      "id": "docs-safety-modes",
+      "url": "https://docs.cohere.com/docs/safety-modes",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-safety-modes.md",
+      "title": "Safety Modes",
+      "sha256": "b16d710ae35afa6fc59feb62e3a60eb225724508632be36ffab5e97ea636a806",
+      "bytes": 12766,
+      "fetched_at": "2026-07-03T18:03:43+00:00"
+    },
+    {
+      "id": "docs-tokens-and-tokenizers",
+      "url": "https://docs.cohere.com/docs/tokens-and-tokenizers",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-tokens-and-tokenizers.md",
+      "title": "A Guide to Tokens and Tokenizers",
+      "sha256": "3a51a1acac022ec9059dd7010b1dccd5b151df4223bec21ed81bb2f77d4dd4e9",
+      "bytes": 4488,
+      "fetched_at": "2026-07-03T18:03:44+00:00"
+    },
+    {
+      "id": "docs-rate-limits",
+      "url": "https://docs.cohere.com/docs/rate-limits",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-rate-limits.md",
+      "title": "Different Types of API Keys and Rate Limits",
+      "sha256": "aee524ba1a2e61cd73b9540b38e7c4e1d4db63922a4a71a6fe463e53666db4ed",
+      "bytes": 3333,
+      "fetched_at": "2026-07-03T18:03:45+00:00"
+    },
+    {
+      "id": "docs-structured-outputs",
+      "url": "https://docs.cohere.com/docs/structured-outputs",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-structured-outputs.md",
+      "title": "How do Structured Outputs Work?",
+      "sha256": "7fb5daa8d5a50d80a0c2a0f001afaf750165b321d134cb3a038903899db18d26",
+      "bytes": 22028,
+      "fetched_at": "2026-07-03T18:03:48+00:00"
+    },
+    {
+      "id": "docs-deployment-options",
+      "url": "https://docs.cohere.com/docs/deployment-options-overview",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-deployment-options.md",
+      "title": "Deployment Options - Overview",
+      "sha256": "32fc2823fcfc235df59183e55d9a63bed0f1ed9722045c03feafd7918f9eb9f7",
+      "bytes": 3900,
+      "fetched_at": "2026-07-03T18:03:49+00:00"
+    },
+    {
+      "id": "docs-private-deployment",
+      "url": "https://docs.cohere.com/docs/private-deployment-overview",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-private-deployment.md",
+      "title": "Private Deployment Overview",
+      "sha256": "bfe71985eaed36377aef0b8ad4c1e51939a2941db649b033eb1a9dec50ebc278",
+      "bytes": 2530,
+      "fetched_at": "2026-07-03T18:03:50+00:00"
+    },
+    {
+      "id": "docs-single-container",
+      "url": "https://docs.cohere.com/docs/single-container-on-private-clouds",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-single-container.md",
+      "title": "Deploying Models in Private Environments",
+      "sha256": "688ebb3121fa885430013034a23c3a2d070a25bf41eedcac72a2ccf5b277292e",
+      "bytes": 19221,
+      "fetched_at": "2026-07-03T18:03:51+00:00"
+    },
+    {
+      "id": "docs-north-mini-code",
+      "url": "https://docs.cohere.com/docs/north-mini-code-1.0",
+      "method": "docs-md",
+      "status": "ok",
+      "file": "docs-north-mini-code.md",
+      "title": "North Mini Code",
+      "sha256": "b40894f09b26d95b981ed44c7d90d94fc7c8d99c35a74700a0f806a63ac03d33",
+      "bytes": 1226,
+      "fetched_at": "2026-07-03T18:03:52+00:00"
+    },
+    {
+      "id": "site-north",
+      "url": "https://cohere.com/north",
+      "method": "jina",
+      "status": "ok",
+      "file": "site-north.md",
+      "title": "North: The AI Platform Where Work Flows | Cohere",
+      "sha256": "3cdb6820370d6557c0ccd83bb0d4f8bce0f506a1d9bc641c8fc2944808fbbcb4",
+      "bytes": 49793,
+      "fetched_at": "2026-07-03T18:04:01+00:00"
+    },
+    {
+      "id": "site-security",
+      "url": "https://cohere.com/security",
+      "method": "jina",
+      "status": "ok",
+      "file": "site-security.md",
+      "title": "AI Security and Data Protection | Cohere",
+      "sha256": "a357ca9889ecc555d858eabbf73a7a81b7c38bfe118f902b7d0d97492081bf32",
+      "bytes": 6266,
+      "fetched_at": "2026-07-03T18:04:14+00:00"
+    },
+    {
+      "id": "blog-north-ga",
+      "url": "https://cohere.com/blog/north-ga",
+      "method": "jina",
+      "status": "ok",
+      "file": "blog-north-ga.md",
+      "title": "North by Cohere: Now Widely Available Agentic AI Platform",
+      "sha256": "5a32606be29742b029d3affd1711507843b042524a8a30aee1a743275020b349",
+      "bytes": 13040,
+      "fetched_at": "2026-07-03T18:04:25+00:00"
+    },
+    {
+      "id": "blog-meet-north",
+      "url": "https://cohere.com/blog/meet-north",
+      "method": "jina",
+      "status": "ok",
+      "file": "blog-meet-north.md",
+      "title": "Meet North: Your AI workspace for real productivity gains",
+      "sha256": "bed63021b6faeabd0aea67e0a0245d4be3b9072de42bdd280b2c766b8d8d907b",
+      "bytes": 24694,
+      "fetched_at": "2026-07-03T18:04:35+00:00"
+    }
+  ]
+}

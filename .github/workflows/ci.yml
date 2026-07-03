@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+
+      # No COHERE_API_KEY exists in CI on purpose: the suite must prove
+      # itself with zero network and zero credentials (replay fixtures).
+      - name: Tests
+        run: pytest
+
+      - name: Eval run (smoke suite, replay)
+        run: evals run --suite smoke --mode replay --out /tmp/smoke-results.json
+
+      - name: Eval gate (smoke) vs committed baseline
+        run: >
+          evals gate
+          --results /tmp/smoke-results.json
+          --baseline evals/baselines/smoke-replay.json
+          --config evals/config.json
+
+      - name: Eval run (full real suite, replay over recorded live fixtures)
+        run: evals run --suite all --mode replay --out /tmp/real-results.json
+
+      - name: Eval gate (real suite) vs committed baseline
+        run: >
+          evals gate
+          --results /tmp/real-results.json
+          --baseline evals/baselines/real-replay.json
+          --config evals/config.json

@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "endpoint": "embed",
+    "mode": "synthetic",
+    "note": "hand-crafted synthetic fixture for the smoke suite; NOT real Cohere API output; regenerate with scripts/make_synthetic_fixtures.py",
+    "recorded_at": "2026-07-03T19:09:32+00:00"
+  },
+  "request": {
+    "embedding_types": [
+      "float"
+    ],
+    "input_type": "search_query",
+    "model": "embed-v4.0",
+    "output_dimension": 1024,
+    "texts": [
+      "What was Aurora Coffee Roasters' revenue last year?"
+    ]
+  },
+  "response": {
+    "embeddings": {
+      "float": [
+        [
+          0.1,
+          0.6,
+          0.1,
+          0.0,
+          0.3,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "id": "synthetic-embed"
+  }
+}

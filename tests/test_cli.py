@@ -1,0 +1,85 @@
+import json
+
+import pytest
+
+from pincite.cli import main as pincite_main
+from pincite.evals.cli import main as evals_main
+
+
+def test_evals_run_smoke_replay_exits_zero_and_writes_results(repo_root, tmp_path, capsys):
+    out = tmp_path / "smoke.json"
+    rc = evals_main([
+        "run", "--suite", "smoke", "--mode", "replay",
+        "--repo-root", str(repo_root), "--out", str(out),
+    ])
+    assert rc == 0
+    results = json.loads(out.read_text())
+    assert results["accuracy"]["retrieval_hit_rate"] == 1.0
+    assert "0 errors" in capsys.readouterr().out
+
+
+def test_evals_gate_passes_against_committed_baseline(repo_root, tmp_path, capsys):
+    out = tmp_path / "smoke.json"
+    assert evals_main([
+        "run", "--suite", "smoke", "--mode", "replay",
+        "--repo-root", str(repo_root), "--out", str(out),
+    ]) == 0
+    rc = evals_main([
+        "gate", "--results", str(out),
+        "--baseline", str(repo_root / "evals" / "baselines" / "smoke-replay.json"),
+        "--config", str(repo_root / "evals" / "config.json"),
+    ])
+    assert rc == 0
+    assert "GATE PASS" in capsys.readouterr().out
+
+
+def test_evals_gate_fails_on_doctored_regression(repo_root, tmp_path, capsys):
+    baseline_path = repo_root / "evals" / "baselines" / "smoke-replay.json"
+    doctored = json.loads(baseline_path.read_text())
+    doctored["accuracy"]["retrieval_hit_rate"] = 0.5
+    doctored["accuracy"]["faithfulness"] = 0.5
+    bad = tmp_path / "bad.json"
+    bad.write_text(json.dumps(doctored))
+    rc = evals_main([
+        "gate", "--results", str(bad), "--baseline", str(baseline_path),
+        "--config", str(repo_root / "evals" / "config.json"),
+    ])
+    assert rc == 1
+    assert "GATE FAIL" in capsys.readouterr().out
+
+
+def test_evals_gate_missing_file_is_usage_error(repo_root, tmp_path):
+    rc = evals_main([
+        "gate", "--results", str(tmp_path / "absent.json"),
+        "--baseline", str(repo_root / "evals" / "baselines" / "smoke-replay.json"),
+        "--config", str(repo_root / "evals" / "config.json"),
+    ])
+    assert rc == 2
+
+
+def test_evals_run_real_suite_without_index_is_usage_error(repo_root, tmp_path, capsys):
+    rc = evals_main([
+        "run", "--suite", "golden_qa", "--mode", "replay",
+        "--repo-root", str(repo_root), "--db", str(tmp_path / "absent.db"),
+    ])
+    assert rc == 2
+    assert "pincite index" in capsys.readouterr().err
+
+
+def test_evals_rejects_unknown_suite(repo_root):
+    with pytest.raises(SystemExit) as exc:
+        evals_main(["run", "--suite", "nonsense", "--repo-root", str(repo_root)])
+    assert exc.value.code == 2
+
+
+def test_pincite_verify_passes_on_committed_corpus(repo_root, capsys):
+    rc = pincite_main(["--repo-root", str(repo_root), "verify"])
+    assert rc == 0
+    assert "verified" in capsys.readouterr().out
+
+
+def test_pincite_ask_without_index_reports_cleanly(repo_root, tmp_path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)  # no var/index.db here
+    rc = pincite_main(["ask", "anything"])
+    assert rc == 2
+    assert "pincite index" in capsys.readouterr().err
