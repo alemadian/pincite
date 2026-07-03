@@ -99,15 +99,15 @@ Measured per-stage latency in the baseline run (36 questions, trial-tier rate li
 
 | Stage | p50 | p95 | Budget (p50 / p95) |
 | --- | --- | --- | --- |
-| embed query | 248 ms | 2226 ms | 500 / 3000 |
-| dense search | 0.5 ms | 1.1 ms | 50 / 150 |
-| BM25 search | 1.9 ms | 3.6 ms | 50 / 150 |
+| embed query | 187 ms | 701 ms | 500 / 3000 |
+| dense search | 0.3 ms | 0.6 ms | 50 / 150 |
+| BM25 search | 1.1 ms | 2.5 ms | 50 / 150 |
 | rank fusion | 0.0 ms | 0.1 ms | 10 / 30 |
-| rerank | 371 ms | 36802 ms | 800 / 45000 |
-| generate | 1620 ms | 2485 ms | 4000 / 25000 |
-| end to end | 2587 ms | 38882 ms | 6000 / 50000 |
+| rerank | 376 ms | 36699 ms | 800 / 45000 |
+| generate | 1576 ms | 3195 ms | 4000 / 25000 |
+| end to end | 2348 ms | 38781 ms | 6000 / 50000 |
 
-Read the tails honestly: the rerank and end-to-end p95 are dominated by trial-tier 429 backoff (the trial allows 10 rerank requests per minute, and the harness waits rather than fails), and the generate budget carries headroom for the thinking tail of command-a-plus (18.2 s was observed in one run). On a production key those budgets should be retuned hard downward; the point of the harness is that the retuning is one config edit and the gate enforces it from then on.
+Read the tails honestly: the rerank and end-to-end p95 are dominated by trial-tier 429 backoff (the trial allows 10 rerank requests per minute, and the harness waits rather than fails), and the generate budget carries headroom for the thinking tail of command-a-plus (an 18.2 s thinking tail was observed during calibration runs). On a production key those budgets should be retuned hard downward; the point of the harness is that the retuning is one config edit and the gate enforces it from then on.
 
 The smoke suite runs against a small fictional corpus (`evals/smoke_corpus/`) with clearly labeled synthetic fixtures. It proves the machinery end to end with no real-world claims and stays green even where live fixtures are absent.
 
