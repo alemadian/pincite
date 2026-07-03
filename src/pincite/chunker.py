@@ -9,7 +9,8 @@ produce an over-budget chunk.
 Token counts are approximated without a tokenizer dependency as
 max(word count, ceil(chars / 4)), which overestimates for English text.
 The default budget of 480 approximate tokens therefore lands chunks
-safely under the 512-token guidance for Cohere embeddings.
+sized for citation precision and rerank granularity; it also stays under
+the older v3 embedding generation's 512-token limit for portability.
 """
 
 from __future__ import annotations

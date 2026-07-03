@@ -45,7 +45,7 @@ class RetrievalConfig:
     # below this top rerank relevance score the pipeline abstains without
     # calling the chat model; initial value, tune against the live baseline
     abstain_threshold: float = 0.2
-    # approximate-token budget per chunk, kept under the 512-token guidance
+    # approximate-token budget per chunk: citation precision first; also v3-portable
     # for Cohere embeddings with headroom for the approximation error
     max_chunk_tokens: int = 480
 

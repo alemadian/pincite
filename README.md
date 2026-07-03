@@ -12,7 +12,7 @@ Models in the committed configuration, each verified live on 2026-07-03: `comman
 
 An agentic system you can't measure is a system you can't safely change. This repo treats evaluation as CI, not as a notebook: an accuracy suite of golden questions authored from the corpus (retrieval hit rate plus answer faithfulness), a safety suite that requires explicit abstention on questions the corpus cannot answer and zero tolerance for uncited answers, forged citations, or followed prompt injections, and a latency harness that times every pipeline stage against budgets. All three axes feed one gate command that compares against a committed baseline and fails the build on regression, so quality changes are visible in a pull request diff, not discovered in production. The gate also compares suite composition (per-kind coverage, corpus, and question ids, not just totals), so dropping or swapping hard questions cannot fake a pass.
 
-The gates earned their keep during the first live runs: they caught the model echoing a prompt example id as a citation, a correct answer arriving with no citations at all, and a system prompt that made the model abstain because it took an instruction about id fields literally. Each fix is in the history; none of them required touching a threshold.
+The gates earned their keep during the build: they caught a non-retriable timeout on long generations, the model echoing a prompt example id as a citation, a correct answer arriving with no citations at all, an upstream generation failure that needed converting to an explicit refusal, a system prompt that made the model abstain because it took an instruction about id fields literally, and, after a fixture re-record, an index whose embeddings no longer matched the recorded retrieval fixtures, which the gate refused as shrunk coverage rather than passing 35 of 36. Six defects; each fix is in the history; none required touching a threshold.
 
 ## Quickstart
 
@@ -23,6 +23,8 @@ python3.11 -m venv .venv
 .venv/bin/pip install -e ".[dev]"
 
 .venv/bin/pytest                          # 117 tests, offline
+.venv/bin/pincite verify                  # corpus files match their pinned sha256
+.venv/bin/pincite index --mode replay     # rebuild the index from recorded fixtures
 .venv/bin/evals run --suite all --mode replay --out out/replay.json
 .venv/bin/evals gate --results out/replay.json --baseline evals/baselines/real-replay.json
 ```
@@ -32,8 +34,7 @@ Live mode needs `COHERE_API_KEY` in the environment (never in a file). Every liv
 ```
 export COHERE_API_KEY=...                 # from dashboard.cohere.com
 
-.venv/bin/pincite verify                  # corpus files match their pinned sha256
-.venv/bin/pincite index --mode live       # chunk + embed the corpus into var/index.db
+.venv/bin/pincite index --mode live       # re-embed the corpus live (records fresh fixtures)
 .venv/bin/evals run --suite all --mode live --out out/live.json
 .venv/bin/evals gate --results out/live.json --baseline evals/baselines/live.json
 .venv/bin/pincite ask "What is the embedding dimensionality of embed-english-v3.0?" --mode live
@@ -78,7 +79,7 @@ Design choices worth naming:
 - The client speaks the raw Cohere v2 wire format over stdlib HTTP. Fixtures therefore document the exact API contract, and replay mode needs no HTTP stack at all. Payload shapes were authored from the pinned docs and then corrected against the live API where the two disagreed (the docs' `citation_options: accurate` example 400s on current chat models; `fast` is what they accept).
 - Citations are read from the structured citations the API returns for document-grounded chat, which live runs showed reliably carry the exact provided document ids. The model's inline square-bracket markers are sloppy (echoed prompt examples, invented variants) and are only consulted as a fallback when no structured citations came back, where they still catch a fabricated reference.
 - Cite-or-abstain is enforced structurally, not just requested: an answer with no valid citation triggers one retry with an explicit reminder, and if it is still uncited the pipeline returns a refusal instead. A model-side generation failure (the API's intermittent NO_VALID_RESPONSE_GENERATED) also becomes a refusal; rate limits and timeouts stay hard errors.
-- Chunks respect a 480 approximate-token budget with a provable invariant (word count and character count both bounded), sized under the 512-token context of the v3 embedding generation and kept at that granularity for rerank and citation precision. H1/H2 boundaries start new chunks so citations point at sections.
+- Chunks respect a 480 approximate-token budget with a provable invariant (word count and character count both bounded). The budget is chosen for citation precision and rerank granularity, small enough that a citation points at a claim rather than a page, and it also stays under the 512-token limit of the older v3 embedding generation for portability. H1/H2 boundaries start new chunks so citations point at sections.
 - Abstention has three paths, all first-class graded outcomes: low rerank confidence before generation, the model refusing on ungroundable questions, and the uncited-twice refusal above.
 
 ## Eval axes and measured results
@@ -129,7 +130,7 @@ tests/             117 tests; sockets disabled and COHERE_API_KEY unset for ever
 
 ## Known gaps
 
-- Faithfulness varies run to run on a thinking model even at temperature 0: across four live runs it was 24, 23, 22, then 24 of 24. The committed tolerance absorbs one question of variance; a larger golden set would shrink the quantization and is the cheapest robustness win available.
+- Faithfulness varies run to run on a thinking model even at temperature 0 (see the tolerance rationale above); a larger golden set would shrink the quantization and is the cheapest robustness win available.
 - One abstain-suite question (Cohere's investors and valuation) intermittently triggers the API's NO_VALID_RESPONSE_GENERATED failure (2 of 5 attempts). The pipeline converts that to an explicit refusal by design, and the recorded fixture set replays the successful attempt; the flake itself is upstream.
 - Token counts are approximated (max of word count and chars/4), deliberately conservative and dependency-free, but not Cohere's tokenizer. Real token counts run lower.
 - Retrieval is single-shot. There is no query rewriting or multi-step tool loop yet; the pipeline seam for an agentic loop (bounded tool use for query refinement, per the corpus agentic-rag guide) is the natural next step.
