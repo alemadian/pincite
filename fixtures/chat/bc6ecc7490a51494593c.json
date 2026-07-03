@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:23+00:00"
+    "recorded_at": "2026-07-03T19:49:29+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "e98f2e7d-e81c-498c-9800-ffe80bb17772",
+    "id": "23e41598-c60f-4e52-b609-9bcf70be803b",
     "message": {
       "citations": [
         {
@@ -101,7 +101,7 @@
         },
         {
           "content_index": 1,
-          "end": 169,
+          "end": 168,
           "sources": [
             {
               "document": {
@@ -114,7 +114,7 @@
             }
           ],
           "start": 124,
-          "text": "accurate citations mode is the default option",
+          "text": "accurate citation mode is the default option",
           "type": "TEXT_CONTENT"
         },
         {
@@ -132,17 +132,53 @@
             }
           ],
           "start": 186,
-          "text": "explicitly specify either mode using the `citation_options={\"mode\": \"accurate\"}` or `citation_options={\"mode\": \"fast\"}` argument in the API call.",
+          "text": "generates its answer first and then provides citations that map to specific segments of the response text after the entire response is generated.",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 453,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-rag-citations#007",
+                "snippet": "## Citation modes\n\nWhen running RAG in streaming mode, it\u2019s possible to configure how citations are generated and presented. You can choose between fast citations or accurate citations, depending on your latency and precision needs.\n\n### Accurate citations\n\nThe model produces its answer first, and then, after the entire response is generated, it provides citations that map to specific segments of the response text. This approach may incur slightly higher latency, but it ensures the citation indices are more precisely aligned with the final text segments of the model\u2019s answer.\n\nThis is the default option, or you can explicitly specify it by adding the `citation_options={\"mode\": \"accurate\"}` argument in the API call.\n\nHere is an example using the same list of pre-defined `messages` as the above.\n\nWith the `citation_options` mode set to `accurate`, we get the citations after the entire response is generated.",
+                "title": "RAG Citations > Citation modes"
+              },
+              "id": "docs-rag-citations#007",
+              "type": "document"
+            }
+          ],
+          "start": 345,
+          "text": "explicitly specify accurate mode using the `citation_options={\"mode\": \"accurate\"}` argument in the API call.",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 591,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-rag-citations#007",
+                "snippet": "## Citation modes\n\nWhen running RAG in streaming mode, it\u2019s possible to configure how citations are generated and presented. You can choose between fast citations or accurate citations, depending on your latency and precision needs.\n\n### Accurate citations\n\nThe model produces its answer first, and then, after the entire response is generated, it provides citations that map to specific segments of the response text. This approach may incur slightly higher latency, but it ensures the citation indices are more precisely aligned with the final text segments of the model\u2019s answer.\n\nThis is the default option, or you can explicitly specify it by adding the `citation_options={\"mode\": \"accurate\"}` argument in the API call.\n\nHere is an example using the same list of pre-defined `messages` as the above.\n\nWith the `citation_options` mode set to `accurate`, we get the citations after the entire response is generated.",
+                "title": "RAG Citations > Citation modes"
+              },
+              "id": "docs-rag-citations#007",
+              "type": "document"
+            }
+          ],
+          "start": 458,
+          "text": "fast citation mode can be used when you prefer lower latency over precise alignment of citation indices with the final response text.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Now I have the document content. Let me analyze it to find the answer to the user's question about citation modes for RAG responses and which is the default.\n\nFrom the first snippet (Citation modes section):\n- It mentions \"fast citations or accurate citations\" as the two citation modes\n- It states: \"This is the default option, or you can explicitly specify it by adding the `citation_options={\\\"mode\\\": \\\"accurate\\\"}` argument in the API call.\" referring to accurate citations\n- There's also an example showing `citation_options={\\\"mode\\\": \\\"fast\\\"}`\n\nSo the citation modes are:\n1. fast citations\n2. accurate citations\n\nAnd the default is accurate citations.\n\nI can ground this information directly from the document content.",
+          "thinking": "Now I have the document content. Let me analyze it to find the answer to the user's question about citation modes in the Chat API for RAG responses and which is the default.\n\nFrom the first snippet (Citation modes section):\n- It mentions \"fast citations or accurate citations\" as the two citation modes\n- It states \"This is the default option\" referring to accurate citations\n- It mentions you can explicitly specify accurate by adding `citation_options={\"mode\": \"accurate\"}` argument\n- There's also an example using `citation_options={\"mode\": \"fast\"}`\n\nSo the citation modes are:\n1. fast citations\n2. accurate citations\n\nAnd the default is accurate citations.\n\nI need to ground this in the document content and provide a concise answer under 150 words.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, the Chat API offers two citation modes for RAG responses: fast citations and accurate citations. The accurate citations mode is the default option, though you can explicitly specify either mode using the `citation_options={\"mode\": \"accurate\"}` or `citation_options={\"mode\": \"fast\"}` argument in the API call.",
+          "text": "Based on the document, the Chat API offers two citation modes for RAG responses: fast citations and accurate citations. The accurate citation mode is the default option, where the model generates its answer first and then provides citations that map to specific segments of the response text after the entire response is generated. You can also explicitly specify accurate mode using the `citation_options={\"mode\": \"accurate\"}` argument in the API call. The fast citation mode can be used when you prefer lower latency over precise alignment of citation indices with the final response text.",
           "type": "text"
         }
       ],
@@ -151,13 +187,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1609,
-        "output_tokens": 216
+        "output_tokens": 262
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2300,
-        "output_tokens": 262,
-        "reasoning_tokens": 149
+        "output_tokens": 329,
+        "reasoning_tokens": 155
       }
     }
   }

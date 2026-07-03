@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:28+00:00"
+    "recorded_at": "2026-07-03T19:50:40+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,117 +60,9 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "14e9b813-bfa1-4c53-95dd-7519f04d798d",
+    "id": "932243d4-29de-4b3e-9262-d39a578af48b",
     "message": {
       "citations": [
-        {
-          "content_index": 1,
-          "end": 88,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 83,
-          "text": "Gmail",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 95,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 90,
-          "text": "Slack",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 107,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 97,
-          "text": "Salesforce",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 116,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 109,
-          "text": "Outlook",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 128,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 118,
-          "text": "Sharepoint",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 136,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#002",
-                "snippet": "*   **Chat & search:**quickly get reliable answers to customer support inquiries, summarize meeting transcripts, punch up marketing copy, and access information from both internal sources (like HR or finance policies) and the web. All responses include citations and reasoning chains of thought for auditability and verification.\n*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\n\n[Video 10](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4.mp4)\n\n0:00\n\n/0:15\n\n![Image 2](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid3_R4_thumb.jpg)\n*   **Asset creation:** draft and refine documents, including PRDs, financial reports, market research, and sales pipeline reports, adhering to your style guide and formatting requirements. Analyze hundreds of documents in parallel like due diligence files with AI tables.\n\n[Video 11](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-.mp4)\n\n0:00\n\n/0:37\n\n![Image 3](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid1--2-_thumb.jpg)\n*   **Automated workflows:** design and deploy multi-agent workflows tailored to your team\u2019s tools, processes, and objectives. Automate everything from repetitive tasks like CRM updates and weekly roundups to full-scale business processes, freeing your team to focus on high-impact work.",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#002",
-              "type": "document"
-            }
-          ],
-          "start": 130,
-          "text": "Linear",
-          "type": "TEXT_CONTENT"
-        },
         {
           "content_index": 1,
           "end": 150,
@@ -185,8 +77,8 @@
               "type": "document"
             }
           ],
-          "start": 142,
-          "text": "NFS/NAS.",
+          "start": 83,
+          "text": "Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, and NFS/NAS.",
           "type": "TEXT_CONTENT"
         },
         {
@@ -228,7 +120,7 @@
       ],
       "content": [
         {
-          "thinking": "Looking at the document content, I can see the relevant information in the first snippet under \"Custom tools and integrations\". It specifically lists the workplace data sources and protocols that North integrates with.\n\nThe document states: \"seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\"\n\nThis directly answers the question about which workplace data sources and protocols North integrates with. I can extract the specific data sources and the protocol from this text.",
+          "thinking": "Looking at the document, I can see the relevant information in the first snippet under \"Custom tools and integrations\". It specifically lists workplace data sources and protocols that North integrates with. Let me extract the exact information:\n\nFrom the document:\n\"*   **Custom tools and integrations:** seamlessly connect to your existing workplace data sources, including Gmail, Slack, Salesforce, Outlook, Sharepoint, Linear, NFS/NAS, and integrate with any Model Context Protocol (MCP) server for secure access to industry-specific or in-house applications.\"\n\nThis clearly states the workplace data sources and the protocol (Model Context Protocol/MCP) that North integrates with.",
           "type": "thinking"
         },
         {
@@ -241,13 +133,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 2725,
-        "output_tokens": 177
+        "output_tokens": 180
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 3310,
-        "output_tokens": 278,
-        "reasoning_tokens": 122
+        "output_tokens": 214,
+        "reasoning_tokens": 125
       }
     }
   }

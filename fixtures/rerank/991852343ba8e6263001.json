@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "rerank",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:35+00:00"
+    "recorded_at": "2026-07-03T19:50:46+00:00"
   },
   "request": {
     "documents": [
@@ -32,7 +32,7 @@
     "top_n": 5
   },
   "response": {
-    "id": "7f51c8e6-4ea2-4bad-819e-5f50c48781c7",
+    "id": "a395d530-611c-4976-8d55-992d6275b729",
     "meta": {
       "api_version": {
         "version": "2"

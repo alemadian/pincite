@@ -35,6 +35,9 @@ jobs:
           --baseline evals/baselines/smoke-replay.json
           --config evals/config.json
 
+      - name: Rebuild index from recorded fixtures (no key, no network)
+        run: pincite index --mode replay
+
       - name: Eval run (full real suite, replay over recorded live fixtures)
         run: evals run --suite all --mode replay --out /tmp/real-results.json
 

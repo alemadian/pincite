@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:50+00:00"
+    "recorded_at": "2026-07-03T19:47:57+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "9c9b72ba-0764-4e24-82f5-c1b5137c57d4",
+    "id": "01c7f750-b31d-42bf-81f0-96ed45edeb4a",
     "message": {
       "citations": [
         {
@@ -86,99 +86,18 @@
               "type": "document"
             }
           ],
-          "start": 79,
-          "text": "1024.",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 124,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-models#012",
-                "snippet": "| Model Name                      | Description                                                                                                               | Modalities                                   | Dimensions                                 | Context Length | Similarity Metric                                             | Endpoints                                                                 |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------ | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                        | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k           | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512            | Cosine Similarity                                             | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "An Overview of Cohere's Models > Embed"
-              },
-              "id": "docs-models#012",
-              "type": "document"
-            },
-            {
-              "document": {
-                "id": "docs-cohere-embed#001",
-                "snippet": "| Latest Model                    | Description                                                                                                                                            | Modality                                     | Dimensions                                 | Max Tokens (Context Length) | Similarity Metric                                             | Endpoints                                                             |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------ | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                                                     | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k                        | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed)                                             |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512                         | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed),  <br />[Embed Jobs](/reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "Cohere's Embed Models (Details and Application)"
-              },
-              "id": "docs-cohere-embed#001",
-              "type": "document"
-            }
-          ],
-          "start": 118,
-          "text": "tables",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 187,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-models#012",
-                "snippet": "| Model Name                      | Description                                                                                                               | Modalities                                   | Dimensions                                 | Context Length | Similarity Metric                                             | Endpoints                                                                 |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------ | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                        | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k           | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512            | Cosine Similarity                                             | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "An Overview of Cohere's Models > Embed"
-              },
-              "id": "docs-models#012",
-              "type": "document"
-            },
-            {
-              "document": {
-                "id": "docs-cohere-embed#001",
-                "snippet": "| Latest Model                    | Description                                                                                                                                            | Modality                                     | Dimensions                                 | Max Tokens (Context Length) | Similarity Metric                                             | Endpoints                                                             |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------ | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                                                     | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k                        | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed)                                             |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512                         | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed),  <br />[Embed Jobs](/reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "Cohere's Embed Models (Details and Application)"
-              },
-              "id": "docs-cohere-embed#001",
-              "type": "document"
-            }
-          ],
-          "start": 168,
-          "text": "\"Dimensions\" column",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 224,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-models#012",
-                "snippet": "| Model Name                      | Description                                                                                                               | Modalities                                   | Dimensions                                 | Context Length | Similarity Metric                                             | Endpoints                                                                 |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------ | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                        | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k           | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512            | Cosine Similarity                                             | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "An Overview of Cohere's Models > Embed"
-              },
-              "id": "docs-models#012",
-              "type": "document"
-            },
-            {
-              "document": {
-                "id": "docs-cohere-embed#001",
-                "snippet": "| Latest Model                    | Description                                                                                                                                            | Modality                                     | Dimensions                                 | Max Tokens (Context Length) | Similarity Metric                                             | Endpoints                                                             |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------ | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                                                     | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k                        | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed)                                             |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512                         | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed),  <br />[Embed Jobs](/reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
-                "title": "Cohere's Embed Models (Details and Application)"
-              },
-              "id": "docs-cohere-embed#001",
-              "type": "document"
-            }
-          ],
-          "start": 219,
-          "text": "1024.",
+          "start": 55,
+          "text": "`embed-english-v3.0` is 1024.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see a table that lists various Cohere embed models. I found the row for `embed-english-v3.0` and can see the \"Dimensions\" column shows \"1024\". This is the embedding dimensionality for embed-english-v3.0.\n\nThe document contains this information in two places - the first table and the second table, both showing the same information.",
+          "thinking": "Looking at the document, I can see a table that lists various Cohere embed models. I found the row for `embed-english-v3.0` and can see the \"Dimensions\" column shows \"1024\". This is the embedding dimensionality for embed-english-v3.0.\n\nThe document contains this information in multiple tables, but the value is consistent: 1024 dimensions.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, the embedding dimensionality of `embed-english-v3.0` is 1024. This information is found in the tables that list Cohere's embed models, where the \"Dimensions\" column for `embed-english-v3.0` shows 1024.",
+          "text": "Based on the document, the embedding dimensionality of `embed-english-v3.0` is 1024.",
           "type": "text"
         }
       ],
@@ -187,13 +106,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1553,
-        "output_tokens": 141
+        "output_tokens": 102
       },
-      "cached_tokens": 336,
+      "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2047,
-        "output_tokens": 191,
-        "reasoning_tokens": 82
+        "output_tokens": 116,
+        "reasoning_tokens": 79
       }
     }
   }

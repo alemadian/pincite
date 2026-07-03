@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:18+00:00"
+    "recorded_at": "2026-07-03T19:49:27+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "7f73dcc3-76f5-4da1-8086-88307bdcd18c",
+    "id": "d46f411a-74c3-45d1-851d-8ef75521c2a4",
     "message": {
       "citations": [
         {
@@ -132,7 +132,7 @@
             }
           ],
           "start": 186,
-          "text": "better suited for state-of-the-art quality and complex use cases.",
+          "text": "better suited for state-of-the-art quality and complex use-cases.",
           "type": "TEXT_CONTENT"
         },
         {
@@ -177,7 +177,7 @@
             }
           ],
           "start": 279,
-          "text": "A light version of the pro variant",
+          "text": "A light version of rerank-v4.0-pro",
           "type": "TEXT_CONTENT"
         },
         {
@@ -213,12 +213,12 @@
             }
           ],
           "start": 362,
-          "text": "better suited for low latency and high throughput use cases.",
+          "text": "better suited for low latency and high throughput use-cases.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 516,
+          "end": 512,
           "sources": [
             {
               "document": {
@@ -230,13 +230,13 @@
               "type": "document"
             }
           ],
-          "start": 467,
+          "start": 463,
           "text": "prioritizes quality and handles complex scenarios",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 603,
+          "end": 572,
           "sources": [
             {
               "document": {
@@ -248,13 +248,13 @@
               "type": "document"
             }
           ],
-          "start": 541,
-          "text": "prioritizes speed and efficiency for high-volume applications.",
+          "start": 539,
+          "text": "prioritizes speed and efficiency.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 667,
+          "end": 639,
           "sources": [
             {
               "document": {
@@ -266,18 +266,18 @@
               "type": "document"
             }
           ],
-          "start": 621,
-          "text": "same multilingual capabilities and data types.",
+          "start": 578,
+          "text": "support the same multilingual capabilities and document types",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Based on the document, I can see the two Rerank v4.0 variants are:\n1. `rerank-v4.0-pro`\n2. `rerank-v4.0-fast`\n\nFrom the first document snippet, I can see the descriptions that explain how they differ:\n\n- `rerank-v4.0-pro`: \"A multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This is better suited for state-of-the-art quality and complex use-cases than its `fast` variant.\"\n\n- `rerank-v4.0-fast`: \"A light version of `rerank-v4.0-pro`, this is a multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This model is better suited for low latency and high throughput use-cases than its `pro` variant.\"\n\nSo the two variants are the pro version and the fast version. The pro version is better for quality and complex use cases, while the fast version is better for low latency and high throughput. Both are multilingual and support the same capabilities, but differ in performance characteristics.\n\nI can ground this information directly from the document content.",
+          "thinking": "Based on the document, I can see the two Rerank v4.0 variants are:\n1. `rerank-v4.0-pro`\n2. `rerank-v4.0-fast`\n\nFrom the first document snippet, I can see the descriptions that explain how they differ:\n\n- `rerank-v4.0-pro`: \"A multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This is better suited for state-of-the-art quality and complex use-cases than its `fast` variant.\"\n\n- `rerank-v4.0-fast`: \"A light version of `rerank-v4.0-pro`, this is a multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This model is better suited for low latency and high throughput use-cases than its `pro` variant.\"\n\nSo the key differences are:\n- `pro` is better for state-of-the-art quality and complex use-cases\n- `fast` is a light version better for low latency and high throughput\n- Both are multilingual and support the same capabilities (English/non-English documents and JSON)\n- Both have the same context length of 32k tokens\n\nI can answer this question using only the provided document content.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, the two Rerank v4.0 variants are:\n\n1. **rerank-v4.0-pro** - A multilingual model for re-ranking English and non-English documents and semi-structured data (JSON), better suited for state-of-the-art quality and complex use cases.\n\n2. **rerank-v4.0-fast** - A light version of the pro variant, also multilingual for the same document types, better suited for low latency and high throughput use cases.\n\nThe key difference is that the pro variant prioritizes quality and handles complex scenarios, while the fast variant prioritizes speed and efficiency for high-volume applications. Both support the same multilingual capabilities and data types.",
+          "text": "Based on the document, the two Rerank v4.0 variants are:\n\n1. **rerank-v4.0-pro** - A multilingual model for re-ranking English and non-English documents and semi-structured data (JSON), better suited for state-of-the-art quality and complex use-cases.\n\n2. **rerank-v4.0-fast** - A light version of rerank-v4.0-pro, also multilingual for the same document types, better suited for low latency and high throughput use-cases.\n\n**Key differences:** The `pro` variant prioritizes quality and handles complex scenarios, while the `fast` variant prioritizes speed and efficiency. Both support the same multilingual capabilities and document types, but serve different performance requirements.",
           "type": "text"
         }
       ],
@@ -286,13 +286,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1642,
-        "output_tokens": 380
+        "output_tokens": 406
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2179,
-        "output_tokens": 498,
-        "reasoning_tokens": 243
+        "output_tokens": 525,
+        "reasoning_tokens": 260
       }
     }
   }

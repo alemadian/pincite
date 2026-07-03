@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:42+00:00"
+    "recorded_at": "2026-07-03T19:49:42+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,30 +60,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "d807da37-0caa-4295-b626-e7c2c4678630",
+    "id": "622caaaf-dbb9-476d-a5ba-301e88ee7b54",
     "message": {
       "citations": [
         {
           "content_index": 1,
           "end": 87,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-rate-limits#001",
-                "snippet": "## Chat API (per model)\n\n| Model               | Trial rate limit | Production rate limit                               |\n| ------------------- | ---------------- | --------------------------------------------------- |\n| Command A+          | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Reasoning | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Translate | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Vision    | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A           | 20 req / min     | 500 req / min                                       |\n| Command R+          | 20 req / min     | 500 req / min                                       |\n| Command R           | 20 req / min     | 500 req / min                                       |\n| Command R7B         | 20 req / min     | 500 req / min                                       |\n| North Mini Code     | 20 req / min     | 500 req / min                                       |",
-                "title": "Different Types of API Keys and Rate Limits > Chat API (per model)"
-              },
-              "id": "docs-rate-limits#001",
-              "type": "document"
-            }
-          ],
-          "start": 51,
-          "text": "rate limit of 20 requests per minute",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 149,
           "sources": [
             {
               "document": {
@@ -95,18 +77,36 @@
               "type": "document"
             }
           ],
-          "start": 113,
-          "text": "capped at 1,000 API calls per month.",
+          "start": 42,
+          "text": "monthly call cap of 1,000 API calls per month",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 140,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-rate-limits#001",
+                "snippet": "## Chat API (per model)\n\n| Model               | Trial rate limit | Production rate limit                               |\n| ------------------- | ---------------- | --------------------------------------------------- |\n| Command A+          | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Reasoning | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Translate | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A Vision    | 20 req / min     | Contact [sales@cohere.com](mailto:sales@cohere.com) |\n| Command A           | 20 req / min     | 500 req / min                                       |\n| Command R+          | 20 req / min     | 500 req / min                                       |\n| Command R           | 20 req / min     | 500 req / min                                       |\n| Command R7B         | 20 req / min     | 500 req / min                                       |\n| North Mini Code     | 20 req / min     | 500 req / min                                       |",
+                "title": "Different Types of API Keys and Rate Limits > Chat API (per model)"
+              },
+              "id": "docs-rate-limits#001",
+              "type": "document"
+            }
+          ],
+          "start": 94,
+          "text": "rate limit of 20 requests per minute per model",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see the relevant information about trial keys and their rate limits for the Chat API. \n\nFrom the first snippet: \"Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month.\"\n\nFrom the second snippet (Chat API table), I can see that for all the models listed under Chat API, the trial rate limit is \"20 req / min\".\n\nSo for trial keys on the Chat API:\n- Rate limit: 20 requests per minute\n- Monthly call cap: 1,000 API calls per month\n\nThis information is directly from the provided documents.",
+          "thinking": "Looking at the document, I can see the relevant information about trial keys and their rate limits for the Chat API. \n\nFrom the first snippet: \"Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month.\"\n\nFrom the second snippet (Chat API table), I can see the trial rate limits per model are all 20 req/min for various models.\n\nSo for the Chat API specifically:\n- Trial keys have a monthly call cap of 1,000 API calls per month\n- The rate limit is 20 requests per minute per model\n\nThe user asked about both rate limit and monthly call cap for trial keys on the Chat API, and both pieces of information are in the document.",
           "type": "thinking"
         },
         {
-          "text": "Based on the provided documents, trial keys have a rate limit of 20 requests per minute for the Chat API and are capped at 1,000 API calls per month.",
+          "text": "Based on the documents, trial keys have a monthly call cap of 1,000 API calls per month and a rate limit of 20 requests per minute per model for the Chat API.",
           "type": "text"
         }
       ],
@@ -115,13 +115,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1755,
-        "output_tokens": 164
+        "output_tokens": 187
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2404,
-        "output_tokens": 188,
-        "reasoning_tokens": 129
+        "output_tokens": 212,
+        "reasoning_tokens": 149
       }
     }
   }

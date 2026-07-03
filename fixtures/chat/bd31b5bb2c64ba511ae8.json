@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:47+00:00"
+    "recorded_at": "2026-07-03T19:47:54+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "8c69ed1e-d662-4a4e-be0d-76bc43e67893",
+    "id": "293bbb46-dd23-4ce8-bd90-786ce443f38f",
     "message": {
       "citations": [
         {
@@ -92,7 +92,7 @@
         },
         {
           "content_index": 1,
-          "end": 114,
+          "end": 119,
           "sources": [
             {
               "document": {
@@ -104,13 +104,31 @@
               "type": "document"
             }
           ],
-          "start": 82,
+          "start": 87,
           "text": "\"What Can Command A+ Be Used For",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 168,
+          "end": 150,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-command-a-plus#001",
+                "snippet": "## Description\n\nCommand A+ is Cohere's first Mixture of Experts model, bringing together the power of a strong agentic model, supporting vision and text on input, and expanding the language support to 48 languages, including all of the official European Union languages. With the MoE architecture, the model brings balance with providing a highly accurate user experience, while balancing out the need for enterprises to have a high throughput, low latency solution that minimizes the amount of GPUs required per instance, offering 1xB200 / 2xH100 support.",
+                "title": "Cohere's Command A+ Model > Description"
+              },
+              "id": "docs-command-a-plus#001",
+              "type": "document"
+            }
+          ],
+          "start": 138,
+          "text": "\"Description",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 217,
           "sources": [
             {
               "document": {
@@ -120,15 +138,24 @@
               },
               "id": "docs-command-a-plus#002",
               "type": "document"
+            },
+            {
+              "document": {
+                "id": "docs-command-a-plus#001",
+                "snippet": "## Description\n\nCommand A+ is Cohere's first Mixture of Experts model, bringing together the power of a strong agentic model, supporting vision and text on input, and expanding the language support to 48 languages, including all of the official European Union languages. With the MoE architecture, the model brings balance with providing a highly accurate user experience, while balancing out the need for enterprises to have a high throughput, low latency solution that minimizes the amount of GPUs required per instance, offering 1xB200 / 2xH100 support.",
+                "title": "Cohere's Command A+ Model > Description"
+              },
+              "id": "docs-command-a-plus#001",
+              "type": "document"
             }
           ],
-          "start": 138,
-          "text": "\"With support for 48 languages",
+          "start": 205,
+          "text": "48 languages",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 194,
+          "end": 307,
           "sources": [
             {
               "document": {
@@ -140,26 +167,8 @@
               "type": "document"
             }
           ],
-          "start": 181,
-          "text": "\"Description\"",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 320,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-command-a-plus#001",
-                "snippet": "## Description\n\nCommand A+ is Cohere's first Mixture of Experts model, bringing together the power of a strong agentic model, supporting vision and text on input, and expanding the language support to 48 languages, including all of the official European Union languages. With the MoE architecture, the model brings balance with providing a highly accurate user experience, while balancing out the need for enterprises to have a high throughput, low latency solution that minimizes the amount of GPUs required per instance, offering 1xB200 / 2xH100 support.",
-                "title": "Cohere's Command A+ Model > Description"
-              },
-              "id": "docs-command-a-plus#001",
-              "type": "document"
-            }
-          ],
-          "start": 215,
-          "text": "\"expanding the language support to 48 languages, including all of the official European Union languages.\"",
+          "start": 262,
+          "text": "all of the official European Union languages.",
           "type": "TEXT_CONTENT"
         }
       ],
@@ -169,7 +178,7 @@
           "type": "thinking"
         },
         {
-          "text": "Based on the document, Command A+ supports 48 languages. This is mentioned in the \"What Can Command A+ Be Used For?\" section which states \"With support for 48 languages...\" and the \"Description\" section which notes \"expanding the language support to 48 languages, including all of the official European Union languages.\"",
+          "text": "Based on the document, Command A+ supports 48 languages. This is mentioned in both the \"What Can Command A+ Be Used For?\" section and the \"Description\" section, which state that Command A+ has support for 48 languages and expands the language support to include all of the official European Union languages.",
           "type": "text"
         }
       ],
@@ -178,12 +187,12 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1541,
-        "output_tokens": 198
+        "output_tokens": 195
       },
-      "cached_tokens": 448,
+      "cached_tokens": 144,
       "tokens": {
         "input_tokens": 2040,
-        "output_tokens": 250,
+        "output_tokens": 251,
         "reasoning_tokens": 131
       }
     }

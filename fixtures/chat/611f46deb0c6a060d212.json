@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:53+00:00"
+    "recorded_at": "2026-07-03T19:48:00+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "f000276e-5de6-407b-9688-0288e0f7ad74",
+    "id": "250b1e65-7b9f-41cc-9f2c-9b2dcf98004b",
     "message": {
       "citations": [
         {
@@ -98,15 +98,60 @@
           "start": 76,
           "text": "256, 512, 1024, and 1536 (with 1536 being the default)",
           "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 198,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-embeddings#007",
+                "snippet": "## Matryoshka Embeddings\n\nMatryoshka learning creates embeddings with coarse-to-fine representation within a single vector; `embed-v4.0` supports multiple output dimensions in the following values: `[256,512,1024,1536]`. To access this, you specify the parameter `output_dimension` when creating the embeddings.\n\n```python PYTHON\ntexts = [\"hello\"]\n\nresponse = co.embed(\n    model=\"embed-v4.0\",\n    texts=texts,\n    output_dimension=1024,\n    input_type=\"classification\",\n    embedding_types=[\"float\"],\n).embeddings\n\n# print out the embeddings\nresponse.float  # returns a vector that is 1024 dimensions\n```",
+                "title": "Introduction to Embeddings at Cohere > Matryoshka Embeddings"
+              },
+              "id": "docs-embeddings#007",
+              "type": "document"
+            }
+          ],
+          "start": 169,
+          "text": "Matryoshka Embeddings section",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 244,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-cohere-embed#001",
+                "snippet": "| Latest Model                    | Description                                                                                                                                            | Modality                                     | Dimensions                                 | Max Tokens (Context Length) | Similarity Metric                                             | Endpoints                                                             |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------ | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                                                     | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k                        | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed)                                             |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512                         | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed),  <br />[Embed Jobs](/reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
+                "title": "Cohere's Embed Models (Details and Application)"
+              },
+              "id": "docs-cohere-embed#001",
+              "type": "document"
+            },
+            {
+              "document": {
+                "id": "docs-models#012",
+                "snippet": "| Model Name                      | Description                                                                                                               | Modalities                                   | Dimensions                                 | Context Length | Similarity Metric                                             | Endpoints                                                                 |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------ | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                        | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k           | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512            | Cosine Similarity                                             | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
+                "title": "An Overview of Cohere's Models > Embed"
+              },
+              "id": "docs-models#012",
+              "type": "document"
+            }
+          ],
+          "start": 220,
+          "text": "model comparison tables.",
+          "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "The user is asking about which output dimensions embed-v4.0 supports. I can see from the document that embed-v4.0 supports multiple output dimensions. Let me find the specific information.\n\nFrom the first snippet: \"Matryoshka learning creates embeddings with coarse-to-fine representation within a single vector; `embed-v4.0` supports multiple output dimensions in the following values: `[256,512,1024,1536]`.\"\n\nFrom the table snippets, I can see the same information: \"One of '\\\\[256, 512, 1024, 1536 (default)]'\"\n\nSo embed-v4.0 supports output dimensions of 256, 512, 1024, and 1536. The default is 1536.\n\nI can answer this directly from the document content.",
+          "thinking": "The user is asking about which output dimensions embed-v4.0 supports. I need to look through the document to find this information.\n\nFrom the first snippet, I can see: \"Matryoshka learning creates embeddings with coarse-to-fine representation within a single vector; `embed-v4.0` supports multiple output dimensions in the following values: `[256,512,1024,1536]`.\"\n\nFrom the second snippet (table), I can see: \"Dimensions | One of '\\\\[256, 512, 1024, 1536 (default)]'\"\n\nFrom the third snippet (table), I can see the same information: \"Dimensions | One of '\\\\[256, 512, 1024, 1536 (default)]'\"\n\nSo embed-v4.0 supports output dimensions of 256, 512, 1024, and 1536. The default is 1536.\n\nI can answer this directly from the document content.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, embed-v4.0 supports the following output dimensions: 256, 512, 1024, and 1536 (with 1536 being the default).",
+          "text": "Based on the document, embed-v4.0 supports the following output dimensions: 256, 512, 1024, and 1536 (with 1536 being the default). This information is specified in the Matryoshka Embeddings section and confirmed in the model comparison tables.",
           "type": "text"
         }
       ],
@@ -115,13 +160,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1249,
-        "output_tokens": 204
+        "output_tokens": 255
       },
-      "cached_tokens": 336,
+      "cached_tokens": 448,
       "tokens": {
         "input_tokens": 1822,
-        "output_tokens": 221,
-        "reasoning_tokens": 165
+        "output_tokens": 295,
+        "reasoning_tokens": 195
       }
     }
   }

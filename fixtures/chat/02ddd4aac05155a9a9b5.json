@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:34+00:00"
+    "recorded_at": "2026-07-03T19:50:45+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "36a1c98c-0462-4180-9d85-e7dc5706075c",
+    "id": "a69ea23b-c0a0-4f01-9aa5-d251a801c8f5",
     "message": {
       "citations": [
         {
@@ -98,33 +98,15 @@
           "start": 148,
           "text": "instructs the model to output only valid JSON objects.",
           "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 438,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-structured-outputs#003",
-                "snippet": "```bash cURL\ncurl --request POST \\\n  --url https://api.cohere.ai/v2/chat \\\n  --header 'accept: application/json' \\\n  --header 'content-type: application/json' \\\n  --header \"Authorization: bearer [scrubbed] \\\n  --data '{\n    \"model\": \"command-a-plus-05-2026\",\n    \"messages\": [\n      {\n        \"role\": \"user\",\n        \"content\": \"Generate a JSON describing a person, with the fields '\\''name'\\'' and '\\''age'\\''\"\n      }\n    ],\n    \"response_format\": {\n      \"type\": \"json_object\"\n    }\n  }'\n```\n\nBy setting the `response_format` type to `\"json_object\"` in the Chat API, the output of the model is guaranteed to be a valid JSON object.\n\n```\n# Example response\n\n{\n  \"name\": \"Emma Johnson\",\n  \"age\": 32\n}\n\n```\n\nWhen using  `{ \"type\": \"json_object\" }` your `message` should always explicitly instruct the model to generate a JSON (eg: *\"Generate a JSON ...\"*) . Otherwise the model may end up getting stuck generating an infinite stream of characters and eventually run out of context length.\n\nThis feature is currently not supported in [RAG](https://docs.cohere.com/docs/retrieval-augmented-generation-rag) mode.\n\n#### JSON Schema mode\n\nIn JSON Schema mode, you can optionally define a schema as part of the `response_format`  parameter. A [JSON Schema](https://json-schema.org/specification) is a way to describe the structure of the JSON object you want the LLM to generate.\n\nThis forces the LLM to stick to this schema, thus giving you greater control over the output.\n\nFor example, let's say you want the LLM to generate a JSON object with specific keys for a book, such as \"title,\" \"author,\" and \"publication\\_year.\" Your API request might look like this:",
-                "title": "How do Structured Outputs Work? > How to Use Structured Outputs > Structured Outputs (JSON) > JSON mode"
-              },
-              "id": "docs-structured-outputs#003",
-              "type": "document"
-            }
-          ],
-          "start": 363,
-          "text": "return responses that are guaranteed to be properly formatted JSON objects.",
-          "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Based on the document, I can see information about how to guarantee a valid JSON object response from the Chat API. The key information is in the first snippet which states:\n\n\"By setting the `response_format` type to `\\\"json_object\\\"` in the Chat API, the output of the model is guaranteed to be a valid JSON object.\"\n\nThis directly answers the user's question. The document provides examples of how to implement this both in cURL and Python, and explains that this is the method to guarantee valid JSON responses.\n\nI should provide a concise answer based on this factual information from the document.",
+          "thinking": "Based on the document, I can see information about how to guarantee a valid JSON object response from the Chat API. The key information is in the first snippet which states:\n\n\"By setting the `response_format` type to `\\\"json_object\\\"` in the Chat API, the output of the model is guaranteed to be a valid JSON object.\"\n\nThis directly answers the user's question. The document provides examples of how to implement this in both cURL and Python, and explains that this is the method to guarantee valid JSON responses.\n\nI should provide a concise answer based on this factual information from the document.",
           "type": "thinking"
         },
         {
-          "text": "To guarantee a valid JSON object response from the Chat API, set the `response_format` parameter to `{\"type\": \"json_object\"}` in your request. This instructs the model to output only valid JSON objects. For example, include `response_format={\"type\": \"json_object\"}` in your API payload along with your message asking the model to generate JSON. The API will then return responses that are guaranteed to be properly formatted JSON objects.",
+          "text": "To guarantee a valid JSON object response from the Chat API, set the `response_format` parameter to `{\"type\": \"json_object\"}` in your request. This instructs the model to output only valid JSON objects. For example, include `response_format: { \"type\": \"json_object\" }` in your API payload along with your message asking the model to generate JSON. The model will then return a response that is guaranteed to be a properly formatted JSON object.",
           "type": "text"
         }
       ],
@@ -133,12 +115,12 @@
     "usage": {
       "billed_units": {
         "input_tokens": 2239,
-        "output_tokens": 207
+        "output_tokens": 212
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 3029,
-        "output_tokens": 240,
+        "output_tokens": 235,
         "reasoning_tokens": 118
       }
     }

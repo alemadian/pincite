@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:41+00:00"
+    "recorded_at": "2026-07-03T19:47:49+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,12 +60,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "08972841-c476-4232-b8eb-b5f4f88a7daa",
+    "id": "c17c6fd7-8dac-4e93-9e09-2b3cbc30e426",
     "message": {
       "citations": [
         {
           "content_index": 1,
-          "end": 69,
+          "end": 59,
           "sources": [
             {
               "document": {
@@ -86,13 +86,13 @@
               "type": "document"
             }
           ],
-          "start": 47,
+          "start": 37,
           "text": "111 billion parameters",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 96,
+          "end": 86,
           "sources": [
             {
               "document": {
@@ -113,90 +113,18 @@
               "type": "document"
             }
           ],
-          "start": 76,
+          "start": 66,
           "text": "256k context length.",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 153,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-command-a#000",
-                "snippet": "# Command A\n\n> Command A is a performant mode good at tool use, RAG, agents, and multilingual use cases. It has 111 billion parameters and a 256k context length.",
-                "title": "Command A"
-              },
-              "id": "docs-command-a#000",
-              "type": "document"
-            }
-          ],
-          "start": 136,
-          "text": "Command A section",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 173,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-command-a#001",
-                "snippet": "## Description\n\nCommand A is Cohere's most performant model to date, excelling at real world enterprise tasks including tool use, retrieval augmented generation (RAG), agents, and multilingual use cases. At 111B parameters, Command A has a context length of 256K and only requires two GPUs (A100s / H100s) to run, while being significantly more efficient at inference time with 150% higher throughput compared to its predecessor, Command R+ 08-2024.",
-                "title": "Command A > Description"
-              },
-              "id": "docs-command-a#001",
-              "type": "document"
-            }
-          ],
-          "start": 162,
-          "text": "description",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 206,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-command-a#001",
-                "snippet": "## Description\n\nCommand A is Cohere's most performant model to date, excelling at real world enterprise tasks including tool use, retrieval augmented generation (RAG), agents, and multilingual use cases. At 111B parameters, Command A has a context length of 256K and only requires two GPUs (A100s / H100s) to run, while being significantly more efficient at inference time with 150% higher throughput compared to its predecessor, Command R+ 08-2024.",
-                "title": "Command A > Description"
-              },
-              "id": "docs-command-a#001",
-              "type": "document"
-            }
-          ],
-          "start": 189,
-          "text": "\"111B parameters\"",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 232,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-command-a#001",
-                "snippet": "## Description\n\nCommand A is Cohere's most performant model to date, excelling at real world enterprise tasks including tool use, retrieval augmented generation (RAG), agents, and multilingual use cases. At 111B parameters, Command A has a context length of 256K and only requires two GPUs (A100s / H100s) to run, while being significantly more efficient at inference time with 150% higher throughput compared to its predecessor, Command R+ 08-2024.",
-                "title": "Command A > Description"
-              },
-              "id": "docs-command-a#001",
-              "type": "document"
-            }
-          ],
-          "start": 211,
-          "text": "\"256K context length\"",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "The user is asking about Command A specifically, not Command A+. Looking at the document, I can see multiple references to Command A:\n\n1. In the first snippet: \"Command A is a performant mode good at tool use, RAG, agents, and multilingual use cases. It has 111 billion parameters and a 256k context length.\"\n\n2. In the second snippet: \"Command A is Cohere's most performant model to date... At 111B parameters, Command A has a context length of 256K...\"\n\nBoth sources clearly state that Command A has 111 billion parameters and a 256k context length. I can answer this directly from the document content.",
+          "thinking": "The user is asking about Command A's parameters and context length. I can see from the document that Command A has 111 billion parameters and a 256k context length. This information is clearly stated in the first snippet and confirmed in the second snippet. I should provide this answer directly from the document content.",
           "type": "thinking"
         },
         {
-          "text": "Based on the provided documents, Command A has 111 billion parameters and a 256k context length. This information is stated in both the Command A section and its description, which specify \"111B parameters\" and \"256K context length\" respectively.",
+          "text": "Based on the document, Command A has 111 billion parameters and a 256k context length.",
           "type": "text"
         }
       ],
@@ -205,13 +133,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 928,
-        "output_tokens": 187
+        "output_tokens": 81
       },
-      "cached_tokens": 336,
+      "cached_tokens": 144,
       "tokens": {
         "input_tokens": 1411,
-        "output_tokens": 253,
-        "reasoning_tokens": 136
+        "output_tokens": 107,
+        "reasoning_tokens": 61
       }
     }
   }

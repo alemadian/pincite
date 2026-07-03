@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:13:48+00:00"
+    "recorded_at": "2026-07-03T19:51:57+00:00"
   },
   "request": {
     "citation_options": {
@@ -67,12 +67,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "a939e429-5621-4768-bfb5-9852e65d1500",
+    "id": "4ed1c0b6-a443-4d86-9e08-8095bb71052c",
     "message": {
       "citations": [
         {
           "content_index": 1,
-          "end": 82,
+          "end": 84,
           "sources": [
             {
               "document": {
@@ -93,18 +93,45 @@
               "type": "document"
             }
           ],
-          "start": 77,
-          "text": "1024.",
+          "start": 55,
+          "text": "`embed-english-v3.0` is 1024.",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 166,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-models#012",
+                "snippet": "| Model Name                      | Description                                                                                                               | Modalities                                   | Dimensions                                 | Context Length | Similarity Metric                                             | Endpoints                                                                 |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------ | -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                        | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k           | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512            | Cosine Similarity                                             | [Embed](../reference/embed),  <br />[Embed Jobs](../reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
+                "title": "An Overview of Cohere's Models > Embed"
+              },
+              "id": "docs-models#012",
+              "type": "document"
+            },
+            {
+              "document": {
+                "id": "docs-cohere-embed#001",
+                "snippet": "| Latest Model                    | Description                                                                                                                                            | Modality                                     | Dimensions                                 | Max Tokens (Context Length) | Similarity Metric                                             | Endpoints                                                             |\n| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------ | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |\n| `embed-v4.0`                    | A model that allows for text and images to be classified or turned into embeddings                                                                     | Text, Images, Mixed texts/images (i.e. PDFs) | One of '\\[256, 512, 1024, 1536 (default)]' | 128k                        | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed)                                             |\n| `embed-english-v3.0`            | A model that allows for text to be classified or turned into embeddings. English only. | Text, Images                                 | 1024                                       | 512                         | Cosine Similarity, Dot Product Similarity, Euclidean Distance | [Embed](/reference/embed),  <br />[Embed Jobs](/reference/embed-jobs) |\n| `embed-english-light-v3.0`      | A smaller, faster version of `embed-english-v3.0`. Almost as capable, but a lot faster. English only.",
+                "title": "Cohere's Embed Models (Details and Application)"
+              },
+              "id": "docs-cohere-embed#001",
+              "type": "document"
+            }
+          ],
+          "start": 106,
+          "text": "table under the \"Dimensions\" column for that specific model.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see a table that lists the embed-english-v3.0 model and its specifications. In the table, under the \"Dimensions\" column for embed-english-v3.0, it shows \"1024\". This is the embedding dimensionality the user is asking about.\n\nThe document contains this information in multiple places, but the most direct answer is in the table where embed-english-v3.0 is listed with dimensions of 1024.\n\nI can answer this question directly from the document content.",
+          "thinking": "Looking at the document, I can see a table that lists the embed-english-v3.0 model and its specifications. In the table, under the \"Dimensions\" column for embed-english-v3.0, it shows \"1024\". This is the embedding dimensionality of the model.\n\nThe document contains factual information about the models including their dimensions, and I can directly cite this information.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, the embedding dimensionality of embed-english-v3.0 is 1024.",
+          "text": "Based on the document, the embedding dimensionality of `embed-english-v3.0` is 1024. This is shown in the table under the \"Dimensions\" column for that specific model.",
           "type": "text"
         }
       ],
@@ -113,13 +140,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1653,
-        "output_tokens": 128
+        "output_tokens": 119
       },
-      "cached_tokens": 448,
+      "cached_tokens": 1984,
       "tokens": {
         "input_tokens": 2161,
-        "output_tokens": 142,
-        "reasoning_tokens": 107
+        "output_tokens": 145,
+        "reasoning_tokens": 79
       }
     }
   }

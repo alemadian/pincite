@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:16:21+00:00"
+    "recorded_at": "2026-07-03T19:51:37+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,15 +60,15 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "81a7ce10-aacc-46b5-a50b-11984ba983b5",
+    "id": "e2f1876e-afd2-4b0f-8be5-c20dfb07bcec",
     "message": {
       "content": [
         {
-          "thinking": "The document I received appears to be a collection of website navigation and content snippets from Cohere's website. It does not contain information about Cohere's investors or company valuation. I need to check if there are any other documents that might contain this information. However, based on the rules, I can only use the provided documents. Since the document I have doesn't contain the needed information about investors and valuation, I should respond with \"I can't ground this\" followed by a short sentence naming what is missing.",
+          "thinking": "The document I received appears to be a website navigation or partial content from Cohere's website. It doesn't contain information about investors or company valuation. I need to check if there are more documents or if I need to respond that I can't ground this information.\n\nLooking at the content, it's mostly navigation links and some product descriptions, but no information about investors or valuation. I should respond that I can't ground this because the documents don't contain the needed information.",
           "type": "thinking"
         },
         {
-          "text": "I can't ground this. The provided documents do not contain information about Cohere's investors or company valuation.",
+          "text": "I can't ground this. The documents don't contain information about Cohere's investors or company valuation.",
           "type": "text"
         }
       ],
@@ -77,13 +77,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 2300,
-        "output_tokens": 122
+        "output_tokens": 109
       },
-      "cached_tokens": 2848,
+      "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2890,
-        "output_tokens": 125,
-        "reasoning_tokens": 101
+        "output_tokens": 112,
+        "reasoning_tokens": 90
       }
     }
   }

@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:47+00:00"
+    "recorded_at": "2026-07-03T19:50:58+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,15 +60,15 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "a7b1f30c-0498-44ed-884c-96f6ef23302d",
+    "id": "7d73c7db-db6a-4892-b2c6-871eafd8cff5",
     "message": {
       "content": [
         {
-          "thinking": "I have the document content now. Let me analyze it to find information about models Cohere plans to release next quarter.\n\nLooking through the document, I can see several models mentioned:\n- command-a-03-2025 (Live)\n- command-r7b-12-2024 (Live)\n- command-a-translate-08-2025 (Live)\n- command-a-reasoning-08-2025 (Live)\n- command-a-plus-05-2026 (General info shows release date May 20, 2026)\n\nThe document shows various models with their release dates or availability status. However, I don't see any explicit mention of \"next quarter\" or specific quarter timing for upcoming releases. The document shows some models as \"Live\" and one with a specific future date (May 20, 2026).\n\nI need to check if there's any information about upcoming releases or planned releases. Looking at the table, I see \"command-a-plus-05-2026\" with a release date of May 20, 2026, but that's quite far in the future.\n\nI don't see any specific information about what models Cohere plans to release next quarter. The document shows current live models and one future model, but doesn't mention quarterly release plans.\n\nSince I cannot find the specific information requested about next quarter's planned releases, I should respond with \"I can't ground this\" and explain what's missing.",
+          "thinking": "I have the document content now. Let me analyze it to find information about models Cohere plans to release next quarter.\n\nLooking through the document, I can see several model entries with dates in their names:\n- command-a-03-2025 (March 2025)\n- command-a-translate-08-2025 (August 2025) \n- command-a-reasoning-08-2025 (August 2025)\n- command-a-plus-05-2026 (May 2026)\n\nThe document shows these models as \"Live\" status, meaning they are available now. However, I need to determine what \"next quarter\" means. Since I don't have the current date from the document, I cannot determine which quarter we're currently in or what \"next quarter\" would be.\n\nThe document shows models with future dates (like 2026) but doesn't explicitly state they are planned for release next quarter. The document shows various models but doesn't contain information about release timelines for upcoming quarters.\n\nI don't see any explicit statement about what models Cohere plans to release next quarter. The document shows models with dates but doesn't connect them to quarter-based release plans.\n\nTherefore, I cannot answer this question based on the provided documents.",
           "type": "thinking"
         },
         {
-          "text": "I can't ground this. The document doesn't contain information about Cohere's planned model releases for next quarter.",
+          "text": "I can't ground this. The document doesn't contain information about what models Cohere plans to release next quarter.",
           "type": "text"
         }
       ],
@@ -77,13 +77,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1877,
-        "output_tokens": 307
+        "output_tokens": 269
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2376,
-        "output_tokens": 310,
-        "reasoning_tokens": 286
+        "output_tokens": 272,
+        "reasoning_tokens": 248
       }
     }
   }

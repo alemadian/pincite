@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:13:50+00:00"
+    "recorded_at": "2026-07-03T19:52:02+00:00"
   },
   "request": {
     "citation_options": {
@@ -67,12 +67,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "719c543e-2b01-43e9-abaa-2dc36473b831",
+    "id": "8a54d67a-840e-4cdf-a958-ad1c72bfae37",
     "message": {
       "citations": [
         {
           "content_index": 1,
-          "end": 94,
+          "end": 127,
           "sources": [
             {
               "document": {
@@ -93,13 +93,13 @@
               "type": "document"
             }
           ],
-          "start": 87,
+          "start": 120,
           "text": "10,000.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 181,
+          "end": 215,
           "sources": [
             {
               "document": {
@@ -111,13 +111,13 @@
               "type": "document"
             }
           ],
-          "start": 111,
-          "text": "rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models",
+          "start": 144,
+          "text": "rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 254,
+          "end": 292,
           "sources": [
             {
               "document": {
@@ -129,13 +129,13 @@
               "type": "document"
             }
           ],
-          "start": 194,
-          "text": "return an error if more than 10,000 documents are submitted.",
+          "start": 234,
+          "text": "throw an error if more than 10,000 documents are submitted",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 358,
+          "end": 374,
           "sources": [
             {
               "document": {
@@ -147,13 +147,13 @@
               "type": "document"
             }
           ],
-          "start": 293,
-          "text": "number of documents multiplied by the maximum chunks per document",
+          "start": 315,
+          "text": "formula: Number of documents \u00d7 max_chunks_per_doc > 10,000.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 423,
+          "end": 436,
           "sources": [
             {
               "document": {
@@ -165,8 +165,35 @@
               "type": "document"
             }
           ],
-          "start": 377,
-          "text": "max_chunks_per_doc set to 1 for rerank models.",
+          "start": 387,
+          "text": "max_chunks_per_doc is set to 1 for rerank models.",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 508,
+          "sources": [
+            {
+              "document": {
+                "id": "docs-reranking-best-practices#003",
+                "snippet": "## Max Number of Documents\n\nWhen using rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5 and rerank-v3.0 models, the endpoint will throw an error if the user attempts to pass more than 10,000 documents at a time. The maximum number of documents that can be passed to the endpoint is calculated with the following inequality: Number of documents \\* max\\_chunks\\_per\\_doc >10,000.\n\nIf Number of documents \\* max\\_chunks\\_per\\_doc exceeds 10,000, the endpoint will return an error. By default, the max\\_chunks\\_per\\_doc is set to 1 for rerank models.",
+                "title": "Best Practices for using Rerank > Max Number of Documents"
+              },
+              "id": "docs-reranking-best-practices#003",
+              "type": "document"
+            },
+            {
+              "document": {
+                "id": "docs-reranking-best-practices#001",
+                "snippet": "## Optimizing Performance\n\nIn the following tables, you'll find recommendations for getting the best performance out of Rerank v4.0, v3.5, and v3.0.\n\n| Constraint                    | Minimum | Maximum                                                                           | Default Value |\n| ----------------------------- | ------- | --------------------------------------------------------------------------------- | :------------ |\n| Number of Documents           | 1       | 10,000                                                                            | N/A           |\n| Max Number of Chunks          | 1       | N/A                                                                               | 1             |\n| Number of Tokens per Document | 1       | N/A (see [below ](/docs/reranking-best-practices#document-chunking)for more info) | N/A           |\n| Number of Tokens per Query    | 1       | 2048                                                                              | N/A           |",
+                "title": "Best Practices for using Rerank > Optimizing Performance"
+              },
+              "id": "docs-reranking-best-practices#001",
+              "type": "document"
+            }
+          ],
+          "start": 475,
+          "text": "\"Best Practices for using Rerank\"",
           "type": "TEXT_CONTENT"
         }
       ],
@@ -176,7 +203,7 @@
           "type": "thinking"
         },
         {
-          "text": "The maximum number of documents that can be passed to the Rerank endpoint at a time is 10,000. This applies to rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models, which will return an error if more than 10,000 documents are submitted. This limit is calculated based on the number of documents multiplied by the maximum chunks per document, with the default max_chunks_per_doc set to 1 for rerank models.",
+          "text": "Based on the provided documents, the maximum number of documents that can be passed to the Rerank endpoint at a time is 10,000. This applies to rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models. The endpoint will throw an error if more than 10,000 documents are submitted, calculated using the formula: Number of documents \u00d7 max_chunks_per_doc > 10,000. By default, max_chunks_per_doc is set to 1 for rerank models. This information is documented in the \"Best Practices for using Rerank\" section.",
           "type": "text"
         }
       ],
@@ -185,12 +212,12 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1059,
-        "output_tokens": 262
+        "output_tokens": 288
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 1567,
-        "output_tokens": 318,
+        "output_tokens": 354,
         "reasoning_tokens": 153
       }
     }

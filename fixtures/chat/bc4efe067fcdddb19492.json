@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:31+00:00"
+    "recorded_at": "2026-07-03T19:50:43+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "91096f06-b113-44c1-8c9c-4aa887b1868e",
+    "id": "7baf826d-cd55-4690-a7e9-dfabe65b1fe3",
     "message": {
       "citations": [
         {
@@ -83,7 +83,7 @@
         },
         {
           "content_index": 1,
-          "end": 237,
+          "end": 243,
           "sources": [
             {
               "document": {
@@ -95,18 +95,36 @@
               "type": "document"
             }
           ],
-          "start": 213,
-          "text": "SOC 2 Type II compliant.",
+          "start": 142,
+          "text": "\"Our API platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant.\"",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 350,
+          "sources": [
+            {
+              "document": {
+                "id": "site-security#003",
+                "snippet": "*   Our models run on any cloud AI/ML platform, including OCI, Azure, AWS, and Google CP\n\n*   You\u2019ll benefit from third-party cloud security standards and certifications\n\n![Image 18: Image for Aesthetics Purposes](https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2484012ebc7edefa6a7f2bcd0dfea81529569d38-1128x1128.png?auto=format&fit=max&q=90&w=564)\n\n![Image 19: Image for Aesthetics Purposes](https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2484012ebc7edefa6a7f2bcd0dfea81529569d38-1128x1128.png?auto=format&fit=max&q=90&w=564)\n\n#### Secure model development\n\n*   We simulate adversarial attacks on our systems to test for vulnerabilities and improve defenses\n\n*   We carefully track the lineage of our training data to guard against data poisoning and malicious content\n\n*   We evaluate our models against internal and external benchmarks\n\n![Image 20: Image for Aesthetics Purposes](https://cdn.sanity.io/images/rjtqmwfu/web3-prod/82f83f88dadf7ce19d435ef010b37174cee2f77f-1128x1128.png?auto=format&fit=max&q=90&w=564)\n\n![Image 21: Image for Aesthetics Purposes](https://cdn.sanity.io/images/rjtqmwfu/web3-prod/82f83f88dadf7ce19d435ef010b37174cee2f77f-1128x1128.png?auto=format&fit=max&q=90&w=564)\n\n#### The Cohere API\n\n*   Our API platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant\n\n*   Our advanced threat detection systems continuously monitor for suspicious activity\n\n*   We conduct annual third-party audits and penetration tests to identify and address vulnerabilities\n\n![Image 22: Image for Aesthetics Purposes](https://cdn.sanity.io/images/rjtqmwfu/web3-prod/07128c31f347c560a743f2670bf0fa02ebc2afa8-1128x1128.png?auto=format&fit=max&q=90&w=564)",
+                "title": "Industry-leading AI security and data protection > Designed for safety and scalability > Third-party cloud deployments"
+              },
+              "id": "site-security#003",
+              "type": "document"
+            }
+          ],
+          "start": 271,
+          "text": "adheres to global security standards including SOC 2, ISO 27001, and ISO 42001.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document content, I can see several relevant pieces of information about Cohere's security compliance certifications:\n\n1. In the first snippet, under \"The Cohere API\" section, it states: \"Our API platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant\"\n\n2. In the second snippet, under \"Security-first design and deployment\", it mentions: \"Compliance with global standards: adheres to the highest international security standards, including GDPR, SOC 2, ISO 27001, and ISO 42001\"\n\nSo the document explicitly mentions SOC 2 Type II compliance for the API platform, and also lists SOC 2 among the global standards they adhere to. The question specifically asks about \"Cohere's API platform\" security compliance certification, and the first snippet directly addresses this by stating the API platform is \"SOC 2 Type II compliant\".\n\nThis is a factual claim directly from the document, so I can answer with confidence.",
+          "thinking": "Looking at the document, I can see several relevant pieces of information about Cohere's security compliance certifications:\n\n1. In the first snippet, under \"The Cohere API\" section, it states: \"Our API platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant\"\n\n2. In the second snippet, under \"Security-first design and deployment\", it mentions: \"Compliance with global standards: adheres to the highest international security standards, including GDPR, SOC 2, ISO 27001, and ISO 42001\"\n\nSo the document explicitly mentions SOC 2 Type II compliance for the API platform, and also lists SOC 2 among the global standards they adhere to. The question asks specifically about \"what security compliance certification does Cohere's API platform have?\" - the most direct answer is SOC 2 Type II compliance as explicitly stated for the API platform.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, Cohere's API platform is SOC 2 Type II compliant. The document specifically states under \"The Cohere API\" section that the platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant.",
+          "text": "Based on the document, Cohere's API platform is SOC 2 Type II compliant. The document specifically states under \"The Cohere API\" section that \"Our API platform is hosted on industry-leading cloud infrastructure and is SOC 2 Type II compliant.\" Additionally, the platform adheres to global security standards including SOC 2, ISO 27001, and ISO 42001.",
           "type": "text"
         }
       ],
@@ -115,13 +133,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 2265,
-        "output_tokens": 245
+        "output_tokens": 254
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2829,
-        "output_tokens": 268,
-        "reasoning_tokens": 196
+        "output_tokens": 287,
+        "reasoning_tokens": 178
       }
     }
   }

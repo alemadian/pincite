@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:43+00:00"
+    "recorded_at": "2026-07-03T19:50:55+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "291b2767-38e1-4045-b381-12225d5fddbd",
+    "id": "f0478cb7-c7a5-45e0-b0fa-a63201abdb7b",
     "message": {
       "content": [
         {
@@ -79,7 +79,7 @@
         "input_tokens": 1215,
         "output_tokens": 135
       },
-      "cached_tokens": 0,
+      "cached_tokens": 448,
       "tokens": {
         "input_tokens": 1701,
         "output_tokens": 138,

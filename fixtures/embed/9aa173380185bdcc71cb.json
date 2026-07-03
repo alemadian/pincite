@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "embed",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:13:46+00:00"
+    "recorded_at": "2026-07-03T19:51:56+00:00"
   },
   "request": {
     "embedding_types": [
@@ -1046,7 +1046,7 @@
         ]
       ]
     },
-    "id": "61bc4bdc-2300-464d-884a-0ef2d01aed33",
+    "id": "41163f1c-76b1-4bc4-b3ea-aa2d6180085d",
     "meta": {
       "api_version": {
         "version": "2"

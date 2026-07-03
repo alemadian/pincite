@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:46+00:00"
+    "recorded_at": "2026-07-03T19:49:47+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "03085748-59b1-4d38-901b-217d49132094",
+    "id": "2c47b7f6-7c8b-4e2b-8558-5dfd4140ab81",
     "message": {
       "citations": [
         {
@@ -204,12 +204,12 @@
             }
           ],
           "start": 218,
-          "text": "\"Leading organizations\"",
+          "text": "\"leading organizations\"",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 325,
+          "end": 292,
           "sources": [
             {
               "document": {
@@ -221,18 +221,36 @@
               "type": "document"
             }
           ],
-          "start": 252,
-          "text": "\"seeing the transformative impact of secure AI agents developed in North\"",
+          "start": 271,
+          "text": "transformative impact",
+          "type": "TEXT_CONTENT"
+        },
+        {
+          "content_index": 1,
+          "end": 411,
+          "sources": [
+            {
+              "document": {
+                "id": "blog-north-ga#000",
+                "snippet": "We believe AI has the potential to eliminate most mundane tasks from daily work. To achieve this, we built [North](https://cohere.com/north), an agentic AI platform that securely accesses all of the data you use in your work, because AI is only as good as the data you give it. By enabling private deployment, we give companies the confidence to put their data into AI, with the efficiency to offer a cost of ownership that makes sense at scale.\n\nWe are expanding from serving a select group of customers to making North widely available, building on our work over the past few months. Leading organizations such as [RBC](https://www.rbc.com/newsroom/news/article.html?article=125967?ref=cohere.com/blog), [Dell](https://cohere.com/blog/dell-partnership), [LG CNS](https://cohere.com/blog/lg-cns-partnership), [stc](https://www.linkedin.com/posts/stc_leap25-activity-7295102813313900544-NgyF?utm_source=share&utm_medium=member_desktop&rcm=ACoAACKI3y0BYFQmDo_-tjQnmDarqoobu4pL484?ref=cohere.com/blog), [Ensemble Health Partners](https://cohere.com/blog/ensemble-partnership), [Second Front](https://cohere.com/blog/second-front-partnership), and most recently [Bell](https://cohere.com/blog/bell-partnership) are seeing the transformative impact of secure AI agents developed in North. These agents are being deployed across critical industries that underpin the global economy, including finance, healthcare, manufacturing, telecommunications, energy, and the public sector.",
+                "title": "North by Cohere: Now Widely Available Agentic AI Platform"
+              },
+              "id": "blog-north-ga#000",
+              "type": "document"
+            }
+          ],
+          "start": 394,
+          "text": "widely available.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see information about North becoming generally available. In the first snippet, there's a specific sentence that mentions \"Leading organizations such as [RBC](https://www.rbc.com/newsroom/news/article.html?article=125967?ref=cohere.com/blog), [Dell](https://cohere.com/blog/dell-partnership), [LG CNS](https://cohere.com/blog/lg-cns-partnership), [stc](https://www.linkedin.com/posts/stc_leap25-activity-7295102813313900544-NgyF?utm_source=share&utm_medium=member_desktop&rcm=ACoAACKI3y0BYFQmDo_-tjQnmDarqoobu4pL484?ref=cohere.com/blog), [Ensemble Health Partners](https://cohere.com/blog/ensemble-partnership), [Second Front](https://cohere.com/blog/second-front-partnership), and most recently [Bell](https://cohere.com/blog/bell-partnership) are seeing the transformative impact of secure AI agents developed in North.\"\n\nThis appears to be the section where North is being made widely available, and it lists the organizations that were named as customers. The document states that these are \"Leading organizations\" that are seeing the impact, and this is in the context of North becoming generally available.\n\nSo the organizations named as North customers when it became generally available are:\n- RBC\n- Dell\n- LG CNS\n- stc\n- Ensemble Health Partners\n- Second Front\n- Bell\n\nI should answer with these organizations, citing the document content.",
+          "thinking": "Looking at the document, I can see information about North becoming generally available. In the first snippet, there's a specific sentence that mentions \"Leading organizations such as [RBC](https://www.rbc.com/newsroom/news/article.html?article=125967?ref=cohere.com/blog), [Dell](https://cohere.com/blog/dell-partnership), [LG CNS](https://cohere.com/blog/lg-cns-partnership), [stc](https://www.linkedin.com/posts/stc_leap25-activity-7295102813313900544-NgyF?utm_source=share&utm_medium=member_desktop&rcm=ACoAACKI3y0BYFQmDo_-tjQnmDarqoobu4pL484?ref=cohere.com/blog), [Ensemble Health Partners](https://cohere.com/blog/ensemble-partnership), [Second Front](https://cohere.com/blog/second-front-partnership), and most recently [Bell](https://cohere.com/blog/bell-partnership) are seeing the transformative impact of secure AI agents developed in North.\"\n\nThis appears to be the section where North is being made widely available, and it lists the organizations that were named as customers/partners. The question asks for \"North customers when it became generally available\" - these organizations appear to be the ones mentioned in this context.\n\nThe organizations listed are:\n- RBC\n- Dell\n- LG CNS\n- stc\n- Ensemble Health Partners\n- Second Front\n- Bell\n\nThese are the organizations named as customers/partners when North became generally available.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, when North became generally available, the following organizations were named as customers:\n\n- RBC\n- Dell\n- LG CNS\n- stc\n- Ensemble Health Partners\n- Second Front\n- Bell\n\nThese were described as \"Leading organizations\" that were \"seeing the transformative impact of secure AI agents developed in North\" at the time of the general availability announcement.",
+          "text": "Based on the document, when North became generally available, the following organizations were named as customers:\n\n- RBC\n- Dell\n- LG CNS\n- stc\n- Ensemble Health Partners\n- Second Front\n- Bell\n\nThese were described as \"leading organizations\" that were already seeing the transformative impact of secure AI agents developed in North as the platform expanded from serving a select group to being widely available.",
           "type": "text"
         }
       ],
@@ -241,13 +259,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 2298,
-        "output_tokens": 402
+        "output_tokens": 400
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2841,
-        "output_tokens": 494,
-        "reasoning_tokens": 325
+        "output_tokens": 506,
+        "reasoning_tokens": 319
       }
     }
   }

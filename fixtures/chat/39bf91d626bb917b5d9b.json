@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:36+00:00"
+    "recorded_at": "2026-07-03T19:49:37+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,12 +60,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "eef6e895-94fb-4934-9582-69aa906a7aa1",
+    "id": "3b1fbbe1-185a-4ced-b483-1737732a52fd",
     "message": {
       "citations": [
         {
           "content_index": 1,
-          "end": 87,
+          "end": 186,
           "sources": [
             {
               "document": {
@@ -77,54 +77,18 @@
               "type": "document"
             }
           ],
-          "start": 60,
-          "text": "typically run on Kubernetes",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 121,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-private-deployment#001",
-                "snippet": "## What is a Private Deployment?\n\nPrivate deployments allow organizations to implement and run AI models within a controlled, internal environment.\n\nIn a private deployment, you manage the model deployment infrastructure (with Cohere's guidance and support). This includes ensuring hardware and driver compatibility as well as installing prerequisites to run the containers. These deployments typically run on Kubernetes, but it\u2019s not a firm requirement.\n\nCohere supports two types of private deployments:\n\n* On-premises (on-prem)\n  <br />Gives you full control over both your data and the AI system on your own premises with your own hardware. You procure your own GPUs, servers and other hardware to insulate your environment from external threats.\n\n* On the cloud, typically a virtual private cloud (VPC)\n  <br />You use infrastructure needed to host AI models from a cloud provider (such as AWS, Azure, GCP, or OCI) while still retaining control of how the data is stored and processed. Cohere can support any VPC on any cloud environment, so long as the necessary hardware requirements are met.",
-                "title": "Private Deployment Overview > What is a Private Deployment?"
-              },
-              "id": "docs-private-deployment#001",
-              "type": "document"
-            }
-          ],
-          "start": 92,
-          "text": "it is not a firm requirement.",
-          "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 224,
-          "sources": [
-            {
-              "document": {
-                "id": "docs-private-deployment#001",
-                "snippet": "## What is a Private Deployment?\n\nPrivate deployments allow organizations to implement and run AI models within a controlled, internal environment.\n\nIn a private deployment, you manage the model deployment infrastructure (with Cohere's guidance and support). This includes ensuring hardware and driver compatibility as well as installing prerequisites to run the containers. These deployments typically run on Kubernetes, but it\u2019s not a firm requirement.\n\nCohere supports two types of private deployments:\n\n* On-premises (on-prem)\n  <br />Gives you full control over both your data and the AI system on your own premises with your own hardware. You procure your own GPUs, servers and other hardware to insulate your environment from external threats.\n\n* On the cloud, typically a virtual private cloud (VPC)\n  <br />You use infrastructure needed to host AI models from a cloud provider (such as AWS, Azure, GCP, or OCI) while still retaining control of how the data is stored and processed. Cohere can support any VPC on any cloud environment, so long as the necessary hardware requirements are met.",
-                "title": "Private Deployment Overview > What is a Private Deployment?"
-              },
-              "id": "docs-private-deployment#001",
-              "type": "document"
-            }
-          ],
-          "start": 143,
-          "text": "\"These deployments typically run on Kubernetes, but it's not a firm requirement.\"",
+          "start": 78,
+          "text": "The first document states: \"These deployments typically run on Kubernetes, but it's not a firm requirement.\"",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the documents, I can see information about private deployments. Let me analyze what they say about Kubernetes requirements:\n\nFrom the first document snippet:\n\"These deployments typically run on Kubernetes, but it's not a firm requirement.\"\n\nThis directly answers the question - Kubernetes is typical but not required.\n\nThe other documents show Kubernetes examples and instructions, but the first document explicitly states it's not a firm requirement.\n\nSo I can answer based on this factual information from the document.",
+          "thinking": "Looking at the documents, I can see information about private deployments. Let me analyze what's relevant to the question \"Do Cohere private deployments require Kubernetes?\"\n\nFrom the first document snippet:\n\"In a private deployment, you manage the model deployment infrastructure (with Cohere's guidance and support). This includes ensuring hardware and driver compatibility as well as installing prerequisites to run the containers. These deployments typically run on Kubernetes, but it's not a firm requirement.\"\n\nThis clearly states that Kubernetes is \"not a firm requirement\" - meaning it's not mandatory.\n\nThe second document mentions VPC deployments using EC2 and EKS (which is Kubernetes-based), but that's specific to AWS.\n\nThe third document shows Kubernetes deployment examples, but this appears to be guidance/instruction rather than a requirement.\n\nThe fourth document also shows Kubernetes setup steps, but again this is guidance rather than a requirement.\n\nThe key evidence is from the first document: \"These deployments typically run on Kubernetes, but it's not a firm requirement.\"\n\nSo the answer is no, they don't require Kubernetes, though it's typical.",
           "type": "thinking"
         },
         {
-          "text": "Based on the provided documents, Cohere private deployments typically run on Kubernetes but it is not a firm requirement. The document states: \"These deployments typically run on Kubernetes, but it's not a firm requirement.\" This means organizations can deploy Cohere models in private environments using other infrastructure approaches if needed, though Kubernetes is the common pattern.",
+          "text": "Based on the documents, Cohere private deployments do not require Kubernetes. The first document states: \"These deployments typically run on Kubernetes, but it's not a firm requirement.\" This indicates that while Kubernetes is the common approach for private deployments, it's optional and organizations can use other infrastructure as long as they meet the necessary hardware and software prerequisites for running the containers.",
           "type": "text"
         }
       ],
@@ -133,13 +97,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1327,
-        "output_tokens": 156
+        "output_tokens": 278
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 1900,
-        "output_tokens": 189,
-        "reasoning_tokens": 90
+        "output_tokens": 290,
+        "reasoning_tokens": 207
       }
     }
   }

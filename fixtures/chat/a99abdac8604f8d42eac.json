@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:12:25+00:00"
+    "recorded_at": "2026-07-03T19:50:26+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "fb89c4b0-f6b5-4b37-88f0-d38a717e58e6",
+    "id": "d50522f5-a1e2-4948-9c29-c60e23c010c3",
     "message": {
       "citations": [
         {
@@ -152,33 +152,15 @@
           "start": 197,
           "text": "ensure resource-efficient performance",
           "type": "TEXT_CONTENT"
-        },
-        {
-          "content_index": 1,
-          "end": 316,
-          "sources": [
-            {
-              "document": {
-                "id": "blog-north-ga#003",
-                "snippet": "[Video 12](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid2--3-.mp4)\n\n0:00\n\n/0:11\n\n![Image 4](https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/media/2025/08/cohere_north_GM_vid2--3-_thumb.jpg)\nNorth unlocks faster, smarter decisions at scale. By connecting your siloed enterprise data and tools through secure AI agents, we empower every employee to find answers, reduce time-to-insight, and create sharable assets with ease.\n\n##### **Security-first design and deployment**\n\nNorth provides a [secure](https://cohere.com/security) platform where organizations can confidently build and deploy AI agents behind their own firewalls, ensuring data privacy and total control. Its lightweight architecture is optimized for private deployments with minimal hardware\u2014as few as two GPUs\u2014ensuring resource-efficient performance across your on-premise infrastructure, hybrid clouds, VPCs, or airgapped environments.\n\nThis level of security is non-negotiable for industries and government agencies where data privacy and regulatory compliance are paramount. The increasing global demand for sovereign AI solutions highlights the critical importance of robust security and privacy measures.\n\nEnterprise-grade protocols are embedded into every layer:",
-                "title": "**Equipping the modern global workplace**"
-              },
-              "id": "blog-north-ga#003",
-              "type": "document"
-            }
-          ],
-          "start": 242,
-          "text": "on-premise infrastructure, hybrid clouds, VPCs, or airgapped environments.",
-          "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see information about North's GPU requirements. In the first snippet, it mentions \"as few as two GPUs\" for North's lightweight architecture. This appears to be the minimum GPU footprint that North can run on according to the document.\n\nLet me check if there are any other mentions of GPU requirements. The other snippets talk about North Mini Code having 3B active parameters, but that's about the model size, not the GPU requirement for the full North platform.\n\nThe relevant information is in the first snippet: \"Its lightweight architecture is optimized for private deployments with minimal hardware\u2014as few as two GPUs\u2014ensuring resource-efficient performance across your on-premise infrastructure...\"\n\nThis directly answers the question about the minimum GPU footprint North can run on.",
+          "thinking": "Looking at the document, I can see information about North's GPU requirements. In the first snippet, it mentions \"as few as two GPUs\" for North's lightweight architecture. This appears to be the minimum GPU footprint mentioned in the document.\n\nThe document states: \"Its lightweight architecture is optimized for private deployments with minimal hardware\u2014as few as two GPUs\u2014ensuring resource-efficient performance across your on-premise infrastructure...\"\n\nThis directly answers the question about the minimum GPU footprint North can run on.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, North can run on as few as two GPUs. The text states that North's lightweight architecture is optimized for private deployments with minimal hardware\u2014\"as few as two GPUs\"\u2014to ensure resource-efficient performance across on-premise infrastructure, hybrid clouds, VPCs, or airgapped environments.",
+          "text": "Based on the document, North can run on as few as two GPUs. The text states that North's lightweight architecture is optimized for private deployments with minimal hardware\u2014\"as few as two GPUs\"\u2014to ensure resource-efficient performance across various deployment environments.",
           "type": "text"
         }
       ],
@@ -187,13 +169,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1111,
-        "output_tokens": 211
+        "output_tokens": 144
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 1622,
-        "output_tokens": 279,
-        "reasoning_tokens": 151
+        "output_tokens": 202,
+        "reasoning_tokens": 96
       }
     }
   }

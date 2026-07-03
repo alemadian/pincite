@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:33+00:00"
+    "recorded_at": "2026-07-03T19:49:35+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "12769d61-6a77-4068-b1ad-ed34a6e6c5e1",
+    "id": "feba59fc-4c14-4efa-9153-68169278551e",
     "message": {
       "citations": [
         {
@@ -102,11 +102,11 @@
       ],
       "content": [
         {
-          "thinking": "The user is asking which two Amazon services offer Cohere's models. I need to look through the document to find the answer.\n\nFrom the first document snippet, I can see:\n\n\"Developers can access a range of Cohere's language models in a private environment via Amazon's AWS Cloud platform. Cohere's models are supported on two Amazon services: **Amazon Bedrock** and **Amazon SageMaker**.\"\n\nThis directly answers the question. The two Amazon services are Amazon Bedrock and Amazon SageMaker.\n\nI should provide a concise answer based on this information, keeping it under 150 words as required.",
+          "thinking": "The user is asking which two Amazon services offer Cohere's models. I need to look through the document to find the answer.\n\nFrom the first snippet, I can see:\n\"Cohere's models are supported on two Amazon services: Amazon Bedrock and Amazon SageMaker.\"\n\nThis directly answers the question. The document clearly states that these are the two Amazon services that offer Cohere's models.\n\nI should provide a concise answer based on this factual information from the document.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, Cohere's models are supported on two Amazon services: Amazon Bedrock and Amazon SageMaker. The document states that developers can access Cohere's language models through Amazon's AWS Cloud platform, with these two specific services hosting the models.",
+          "text": "Based on the document, Cohere's models are supported on two Amazon services: Amazon Bedrock and Amazon SageMaker.",
           "type": "text"
         }
       ],
@@ -115,13 +115,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1564,
-        "output_tokens": 171
+        "output_tokens": 118
       },
       "cached_tokens": 448,
       "tokens": {
         "input_tokens": 2094,
-        "output_tokens": 195,
-        "reasoning_tokens": 120
+        "output_tokens": 142,
+        "reasoning_tokens": 94
       }
     }
   }

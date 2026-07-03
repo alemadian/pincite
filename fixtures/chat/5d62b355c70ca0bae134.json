@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:43+00:00"
+    "recorded_at": "2026-07-03T19:47:51+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "6eced48e-36c6-4fc1-8025-ab53f1972f93",
+    "id": "7cbb0516-a110-4419-8c63-671e02b903eb",
     "message": {
       "citations": [
         {
@@ -84,7 +84,7 @@
       ],
       "content": [
         {
-          "thinking": "Looking at the document, I can see information about Command A and its GPU requirements. In the first snippet, it states: \"Command A has a context length of 256K and only requires two GPUs (A100s / H100s) to run\". This directly answers the question about how many GPUs Command A requires.\n\nThe question is specifically asking about \"Command A\" (not Command A+), and the document clearly states that Command A requires two GPUs.",
+          "thinking": "Looking at the document, I can see information about Command A and its GPU requirements. In the first snippet, it states: \"Command A has a context length of 256K and only requires two GPUs (A100s / H100s) to run\". This directly answers the question about how many GPUs Command A requires.\n\nThe question is specifically asking about \"Command A\" (not Command A+), and the document clearly states it requires two GPUs.",
           "type": "thinking"
         },
         {
@@ -97,13 +97,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1194,
-        "output_tokens": 115
+        "output_tokens": 113
       },
       "cached_tokens": 144,
       "tokens": {
         "input_tokens": 1682,
-        "output_tokens": 128,
-        "reasoning_tokens": 93
+        "output_tokens": 126,
+        "reasoning_tokens": 91
       }
     }
   }

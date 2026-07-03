@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:59+00:00"
+    "recorded_at": "2026-07-03T19:48:05+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "9d5dfb63-b558-42f8-95fc-add834bdfb5f",
+    "id": "e827b9e7-9cea-477e-ab7b-63f3d3c815d0",
     "message": {
       "citations": [
         {
@@ -92,7 +92,7 @@
         },
         {
           "content_index": 1,
-          "end": 150,
+          "end": 205,
           "sources": [
             {
               "document": {
@@ -104,13 +104,13 @@
               "type": "document"
             }
           ],
-          "start": 136,
-          "text": "throw an error",
+          "start": 134,
+          "text": "rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 180,
+          "end": 282,
           "sources": [
             {
               "document": {
@@ -122,13 +122,13 @@
               "type": "document"
             }
           ],
-          "start": 164,
-          "text": "10,000 documents",
+          "start": 224,
+          "text": "throw an error if more than 10,000 documents are submitted",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 276,
+          "end": 364,
           "sources": [
             {
               "document": {
@@ -140,18 +140,18 @@
               "type": "document"
             }
           ],
-          "start": 226,
+          "start": 314,
           "text": "Number of documents \u00d7 max_chunks_per_doc > 10,000.",
           "type": "TEXT_CONTENT"
         }
       ],
       "content": [
         {
-          "thinking": "The user is asking about the maximum number of documents that can be passed to the Rerank endpoint at a time. Looking at the document content, I can see relevant information in the first snippet:\n\n\"When using rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5 and rerank-v3.0 models, the endpoint will throw an error if the user attempts to pass more than 10,000 documents at a time.\"\n\nAnd in the table in the second snippet:\n\"Number of Documents | 1 | 10,000 | N/A\"\n\nThis clearly states that the maximum number of documents is 10,000. I can answer this directly from the document content.",
+          "thinking": "The user is asking about the maximum number of documents that can be passed to the Rerank endpoint at a time. Looking at the document content, I can see several relevant pieces of information:\n\n1. From the first snippet: \"When using rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5 and rerank-v3.0 models, the endpoint will throw an error if the user attempts to pass more than 10,000 documents at a time.\"\n\n2. From the table in the second snippet: \"Number of Documents | 1 | 10,000 | N/A\"\n\nBoth sources confirm that the maximum number of documents is 10,000. The first snippet explains the calculation and error condition, while the table provides a clear constraint.\n\nI can answer this question directly from the document content without needing to use outside knowledge.",
           "type": "thinking"
         },
         {
-          "text": "Based on the document, the maximum number of documents that can be passed to the Rerank endpoint at a time is 10,000. The endpoint will throw an error if more than 10,000 documents are attempted, calculated using the formula: Number of documents \u00d7 max_chunks_per_doc > 10,000.",
+          "text": "Based on the document, the maximum number of documents that can be passed to the Rerank endpoint at a time is 10,000. This applies to rerank-v4.0-pro, rerank-v4.0-fast, rerank-v3.5, and rerank-v3.0 models. The endpoint will throw an error if more than 10,000 documents are submitted, calculated using the formula: Number of documents \u00d7 max_chunks_per_doc > 10,000.",
           "type": "text"
         }
       ],
@@ -160,13 +160,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 959,
-        "output_tokens": 210
+        "output_tokens": 279
       },
-      "cached_tokens": 448,
+      "cached_tokens": 144,
       "tokens": {
         "input_tokens": 1453,
-        "output_tokens": 255,
-        "reasoning_tokens": 145
+        "output_tokens": 324,
+        "reasoning_tokens": 179
       }
     }
   }

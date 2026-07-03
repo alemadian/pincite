@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:27+00:00"
+    "recorded_at": "2026-07-03T19:49:32+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,12 +60,12 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "fe4646bd-0ba9-4856-a200-a103daaa844a",
+    "id": "a4020693-5e28-41dc-b1d7-ff0c1bbcf42d",
     "message": {
       "citations": [
         {
           "content_index": 1,
-          "end": 87,
+          "end": 77,
           "sources": [
             {
               "document": {
@@ -95,13 +95,13 @@
               "type": "document"
             }
           ],
-          "start": 76,
+          "start": 66,
           "text": "CONTEXTUAL.",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 201,
+          "end": 191,
           "sources": [
             {
               "document": {
@@ -113,13 +113,13 @@
               "type": "document"
             }
           ],
-          "start": 113,
+          "start": 103,
           "text": "\"safety_mode always defaults to CONTEXTUAL when used with tools or documents parameters\"",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 320,
+          "end": 310,
           "sources": [
             {
               "document": {
@@ -131,13 +131,13 @@
               "type": "document"
             }
           ],
-          "start": 211,
+          "start": 201,
           "text": "\"if a user does not pass a value to the safety_mode parameter, the API will set it to CONTEXTUAL by default.\"",
           "type": "TEXT_CONTENT"
         },
         {
           "content_index": 1,
-          "end": 375,
+          "end": 382,
           "sources": [
             {
               "document": {
@@ -149,7 +149,7 @@
               "type": "document"
             }
           ],
-          "start": 335,
+          "start": 342,
           "text": "\"Contextual mode is enabled by default.\"",
           "type": "TEXT_CONTENT"
         }
@@ -160,7 +160,7 @@
           "type": "thinking"
         },
         {
-          "text": "Based on the provided documents, the default safety mode in the Chat API is CONTEXTUAL. The documents state that \"safety_mode always defaults to CONTEXTUAL when used with tools or documents parameters\" and that \"if a user does not pass a value to the safety_mode parameter, the API will set it to CONTEXTUAL by default.\" Additionally, \"Contextual mode is enabled by default.\"",
+          "text": "Based on the document, the default safety mode in the Chat API is CONTEXTUAL. The document states that \"safety_mode always defaults to CONTEXTUAL when used with tools or documents parameters\" and that \"if a user does not pass a value to the safety_mode parameter, the API will set it to CONTEXTUAL by default.\" Additionally, it confirms that \"Contextual mode is enabled by default.\"",
           "type": "text"
         }
       ],
@@ -169,12 +169,12 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1307,
-        "output_tokens": 220
+        "output_tokens": 222
       },
-      "cached_tokens": 448,
+      "cached_tokens": 144,
       "tokens": {
         "input_tokens": 1845,
-        "output_tokens": 264,
+        "output_tokens": 266,
         "reasoning_tokens": 144
       }
     }

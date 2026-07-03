@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:11:43+00:00"
+    "recorded_at": "2026-07-03T19:49:43+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "d7011f6d-7c94-4885-8687-88b4eb26ad85",
+    "id": "cb373b20-91a6-4b39-980f-aefdfd15d4fe",
     "message": {
       "citations": [
         {

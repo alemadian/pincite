@@ -2,7 +2,7 @@
   "meta": {
     "endpoint": "chat",
     "mode": "live",
-    "recorded_at": "2026-07-03T19:09:55+00:00"
+    "recorded_at": "2026-07-03T19:48:02+00:00"
   },
   "request": {
     "citation_options": {
@@ -60,7 +60,7 @@
   },
   "response": {
     "finish_reason": "COMPLETE",
-    "id": "a29ee1d5-300c-4e0e-8e19-a87ee7bd30d8",
+    "id": "b4ce5fde-2cd0-42b4-a1eb-7f0c50396d62",
     "message": {
       "citations": [
         {
@@ -102,7 +102,7 @@
       ],
       "content": [
         {
-          "thinking": "The user is asking about which input_type should be used when embedding text passages that will be searched over in semantic search. I need to find the specific information in the document about this.\n\nLooking at the first snippet, I can see:\n\n\"When using embeddings for semantic search, the text passages that are being searched over should be embedded with `input_type=\\\"search_document\\\"`.\"\n\nThis directly answers the question. The document states that for semantic search, the search query should use \"search_query\" and the text passages being searched over should use \"search_document\".\n\nI can provide a concise answer based on this factual information from the document.",
+          "thinking": "The user is asking about which input_type should be used when embedding text passages that will be searched over in semantic search. I need to find the specific information in the document about this.\n\nLooking at the first snippet, I can see:\n\n\"When using embeddings for semantic search, the text passages that are being searched over should be embedded with `input_type=\\\"search_document\\\"`.\"\n\nThis directly answers the question. The document states that for semantic search, the search query should use \"search_query\" and the text passages being searched over should use \"search_document\".\n\nSo the answer is \"search_document\" for the text passages that will be searched over.",
           "type": "thinking"
         },
         {
@@ -115,13 +115,13 @@
     "usage": {
       "billed_units": {
         "input_tokens": 1956,
-        "output_tokens": 189
+        "output_tokens": 192
       },
-      "cached_tokens": 0,
+      "cached_tokens": 144,
       "tokens": {
         "input_tokens": 2611,
-        "output_tokens": 210,
-        "reasoning_tokens": 126
+        "output_tokens": 213,
+        "reasoning_tokens": 129
       }
     }
   }
