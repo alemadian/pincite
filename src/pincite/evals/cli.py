@@ -23,7 +23,12 @@ SUITE_CHOICES = ("smoke", *REAL_SUITES, "all")
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="evals", description=__doc__)
+    parser = argparse.ArgumentParser(
+        prog="evals",
+        description=__doc__,
+        # keep the docstring's example commands on their own lines
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
     sub = parser.add_subparsers(dest="command", required=True)
 
     run_p = sub.add_parser("run", help="run eval suites through the pipeline")

@@ -22,7 +22,12 @@ from .evals.runner import build_real_pipeline, index_corpus
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="pincite", description=__doc__)
+    parser = argparse.ArgumentParser(
+        prog="pincite",
+        description=__doc__,
+        # keep the docstring's example commands on their own lines
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
     parser.add_argument("--repo-root", type=Path, default=Path("."))
     sub = parser.add_subparsers(dest="command", required=True)
 

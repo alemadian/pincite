@@ -119,3 +119,16 @@ def test_pincite_ask_without_index_reports_cleanly(repo_root, tmp_path, capsys, 
     rc = pincite_main(["ask", "anything"])
     assert rc == 2
     assert "pincite index" in capsys.readouterr().err
+
+
+def test_help_keeps_usage_examples_on_their_own_lines(capsys):
+    # the module docstrings double as --help text; argparse's default
+    # formatter reflows them and runs the example commands together
+    for main, example in (
+        (pincite_main, "\n    pincite verify\n"),
+        (evals_main, "\n    evals run --suite smoke --mode replay --out out/smoke.json\n"),
+    ):
+        with pytest.raises(SystemExit) as exc:
+            main(["--help"])
+        assert exc.value.code == 0
+        assert example in capsys.readouterr().out
