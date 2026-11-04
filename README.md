@@ -22,7 +22,7 @@ Replay mode needs no API key and makes no network calls: fixtures under `fixture
 python3.11 -m venv .venv
 .venv/bin/pip install -e ".[dev]"
 
-.venv/bin/pytest                          # 117 tests, offline
+.venv/bin/pytest                          # 122 tests, offline
 .venv/bin/pincite verify                  # corpus files match their pinned sha256
 .venv/bin/pincite index --mode replay     # rebuild the index from recorded fixtures
 .venv/bin/evals run --suite all --mode replay --out out/replay.json
@@ -125,7 +125,7 @@ evals/config.json  floors, tolerances, safety rules, latency budgets (with their
 fixtures/          request-keyed replay fixtures: synthetic (smoke) plus recorded live responses; no headers, scrubbed
 src/pincite/       client, chunker, store, retrieval, generate, pipeline, evals/
 scripts/           fetch_corpus.py (re-pin snapshot), make_synthetic_fixtures.py
-tests/             117 tests; sockets disabled and COHERE_API_KEY unset for every test
+tests/             122 tests; sockets disabled and COHERE_API_KEY unset for every test
 ```
 
 ## Known gaps
