@@ -1,9 +1,12 @@
 import json
+import re
 
 import pytest
 
+from pincite import cli as pincite_cli
 from pincite.cli import main as pincite_main
-from pincite.client import ApiError
+from pincite.client import ApiError, CohereClient, Mode
+from pincite.config import PipelineConfig
 from pincite.evals import runner
 from pincite.evals.cli import main as evals_main
 
@@ -132,3 +135,17 @@ def test_help_keeps_usage_examples_on_their_own_lines(capsys):
             main(["--help"])
         assert exc.value.code == 0
         assert example in capsys.readouterr().out
+
+
+def test_help_ask_example_replays_offline(repo_root, tmp_path):
+    # `pincite --help` shows an ask example and says ask defaults to replay,
+    # so the example must answer from recorded fixtures instead of missing
+    question = re.search(r'pincite ask "([^"]+)"', pincite_cli.__doc__).group(1)
+    client = CohereClient(Mode.REPLAY, fixtures_dir=repo_root / "fixtures")
+    db = tmp_path / "index.db"
+    runner.index_corpus(
+        client, PipelineConfig(), manifest_path=repo_root / "corpus" / "manifest.json", db_path=db
+    )
+    result = runner.build_real_pipeline(client, PipelineConfig(), db).ask(question)
+    assert not result.answer.abstained
+    assert result.answer.cited_ids

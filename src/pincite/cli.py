@@ -2,7 +2,7 @@
 
     pincite verify
     pincite index --mode live
-    pincite ask "What dimensionality are embed-english-v3.0 vectors?"
+    pincite ask "What is the embedding dimensionality of embed-english-v3.0?"
 
 `index` and `ask` default to replay mode, which works offline once
 fixtures exist; pass --mode live (with COHERE_API_KEY set) to hit the
