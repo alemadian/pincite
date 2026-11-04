@@ -36,7 +36,10 @@ def load_json(path: str | Path, what: str) -> dict:
     path = Path(path)
     if not path.exists():
         raise FileNotFoundError(f"{what} not found: {path}")
-    return json.loads(path.read_text(encoding="utf-8"))
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as err:
+        raise ValueError(f"{what} is not valid JSON: {path} ({err})") from err
 
 
 def evaluate_gate(results: dict, baseline: dict, config: dict) -> list[Violation]:

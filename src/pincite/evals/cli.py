@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from ..client import MissingAPIKeyError
+from ..client import ApiError, FixtureMissingError, MissingAPIKeyError
 from .gate import evaluate_gate, load_json
 from .runner import REAL_SUITES, run
 
@@ -53,7 +53,7 @@ def _cmd_run(args: argparse.Namespace) -> int:
             fixtures_dir=fixtures,
             db_path=db_path,
         )
-    except (MissingAPIKeyError, FileNotFoundError, ValueError) as err:
+    except (MissingAPIKeyError, FixtureMissingError, ApiError, FileNotFoundError, ValueError) as err:
         print(f"error: {err}", file=sys.stderr)
         return 2
 
@@ -100,7 +100,7 @@ def _cmd_gate(args: argparse.Namespace) -> int:
         results = load_json(args.results, "results file")
         baseline = load_json(args.baseline, "baseline file")
         config = load_json(args.config, "gate config")
-    except FileNotFoundError as err:
+    except (FileNotFoundError, ValueError) as err:
         print(f"error: {err}", file=sys.stderr)
         return 2
 

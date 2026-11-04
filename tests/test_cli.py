@@ -3,6 +3,8 @@ import json
 import pytest
 
 from pincite.cli import main as pincite_main
+from pincite.client import ApiError
+from pincite.evals import runner
 from pincite.evals.cli import main as evals_main
 
 
@@ -57,6 +59,18 @@ def test_evals_gate_missing_file_is_usage_error(repo_root, tmp_path):
     assert rc == 2
 
 
+def test_evals_gate_corrupt_file_is_usage_error(repo_root, tmp_path, capsys):
+    truncated = tmp_path / "truncated.json"
+    truncated.write_text('{"schema": "pincite-eval-results/v1", "counts": ')
+    rc = evals_main([
+        "gate", "--results", str(truncated),
+        "--baseline", str(repo_root / "evals" / "baselines" / "smoke-replay.json"),
+        "--config", str(repo_root / "evals" / "config.json"),
+    ])
+    assert rc == 2  # a usage error, not the exit code of a gate failure
+    assert "results file is not valid JSON" in capsys.readouterr().err
+
+
 def test_evals_run_real_suite_without_index_is_usage_error(repo_root, tmp_path, capsys):
     rc = evals_main([
         "run", "--suite", "golden_qa", "--mode", "replay",
@@ -64,6 +78,28 @@ def test_evals_run_real_suite_without_index_is_usage_error(repo_root, tmp_path, 
     ])
     assert rc == 2
     assert "pincite index" in capsys.readouterr().err
+
+
+def test_evals_run_client_error_while_building_pipeline_is_usage_error(
+    repo_root, tmp_path, capsys, monkeypatch
+):
+    # the smoke corpus is embedded while the pipeline is built, outside the
+    # per-question error rows, so a client failure there must exit cleanly
+    # with a message instead of a traceback
+    rc = evals_main([
+        "run", "--suite", "smoke", "--mode", "replay",
+        "--repo-root", str(repo_root), "--fixtures", str(tmp_path / "empty"),
+    ])
+    assert rc == 2
+    assert "no replay fixture" in capsys.readouterr().err
+
+    def api_unreachable(*args, **kwargs):
+        raise ApiError(0, "network is unreachable")
+
+    monkeypatch.setattr(runner, "build_smoke_pipeline", api_unreachable)
+    rc = evals_main(["run", "--suite", "smoke", "--mode", "replay", "--repo-root", str(repo_root)])
+    assert rc == 2
+    assert "Cohere API error 0" in capsys.readouterr().err
 
 
 def test_evals_rejects_unknown_suite(repo_root):
