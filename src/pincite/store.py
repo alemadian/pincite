@@ -8,6 +8,7 @@ SQLite keeps chunks and embeddings in one rebuildable file under var/.
 from __future__ import annotations
 
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 from typing import Sequence
 
@@ -38,7 +39,9 @@ def save_index(db_path: str | Path, chunks: Sequence[Chunk], vectors: np.ndarray
     vectors = np.asarray(vectors, dtype=np.float32)
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
-    with sqlite3.connect(db_path) as conn:
+    # the connection's own context manager commits but never closes, so
+    # closing() wraps it to release the file handle when the block exits
+    with closing(sqlite3.connect(db_path)) as conn, conn:
         conn.executescript(_SCHEMA)
         conn.execute("DELETE FROM embeddings")
         conn.execute("DELETE FROM chunks")
@@ -75,7 +78,7 @@ class VectorIndex:
             raise FileNotFoundError(
                 f"index not found at {db_path}; build it with `pincite index`"
             )
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             rows = conn.execute(
                 "SELECT c.chunk_id, c.doc_id, c.seq, c.heading, c.text, c.n_tokens, e.dim, e.vec "
                 "FROM chunks c JOIN embeddings e ON e.chunk_id = c.chunk_id "

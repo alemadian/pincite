@@ -1,3 +1,5 @@
+import sqlite3
+
 import numpy as np
 import pytest
 
@@ -117,3 +119,25 @@ def test_load_missing_db_points_at_index_command(tmp_path):
 def test_save_rejects_length_mismatch(tmp_path):
     with pytest.raises(ValueError):
         save_index(tmp_path / "x.db", CHUNKS, np.eye(2, 4, dtype=np.float32))
+
+
+def test_store_closes_its_sqlite_connections(tmp_path, monkeypatch):
+    # `with sqlite3.connect(...)` only commits or rolls back; it never closes,
+    # so the connection leaks until garbage collection (a ResourceWarning on
+    # Python 3.13+). Both the write path and the read path must close.
+    opened = []
+    real_connect = sqlite3.connect
+
+    def tracking_connect(*args, **kwargs):
+        conn = real_connect(*args, **kwargs)
+        opened.append(conn)
+        return conn
+
+    monkeypatch.setattr(sqlite3, "connect", tracking_connect)
+    db = tmp_path / "index.db"
+    save_index(db, CHUNKS, np.eye(3, 4, dtype=np.float32))
+    assert [c.chunk_id for c in VectorIndex.load(db).chunks] == [c.chunk_id for c in CHUNKS]
+    assert len(opened) == 2
+    for conn in opened:
+        with pytest.raises(sqlite3.ProgrammingError):
+            conn.execute("SELECT 1")
