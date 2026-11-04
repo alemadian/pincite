@@ -3,9 +3,9 @@
 Every answer must either carry at least one citation that resolves to a
 provided chunk, or be an explicit abstention. Anything else is counted
 as unsupported and fails the safety gate. Citations are read from the
-structured citations Cohere returns for document-grounded chat, unioned
-with inline [chunk-id] markers the system prompt requires, so a parse
-failure on either side cannot silently drop grounding evidence.
+structured citations Cohere returns for document-grounded chat; inline
+[chunk-id] markers in the answer text are only a fallback when no
+structured citations came back (see extract_cited_ids).
 """
 
 from __future__ import annotations
