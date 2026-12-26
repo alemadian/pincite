@@ -146,6 +146,10 @@ Cohere's platform runs SaaS, on cloud AI services, in private VPCs, and on-premi
 - Cite-or-abstain auditability. Every answer either carries citations that resolve to sha256-pinned source pages or is an explicit refusal, enforced structurally in the pipeline. That is an audit trail per answer, which is the property regulated deployments actually need.
 - Secrets and provenance. The key lives in an environment variable only, fixtures never store headers and are scrubbed of credential-shaped values, and the corpus manifest records where every grounding byte came from and when.
 
+## Author
+
+Built by [Al Emadian](https://alemadian.com). It has two siblings: [claimcheck](https://github.com/alemadian/claimcheck) reviews marketing copy under the same cite-or-abstain rule, and [qa-eval-harness](https://github.com/alemadian/qa-eval-harness) scores answers that cite their sources.
+
 ## Corpus attribution
 
 All content under `corpus/` belongs to Cohere and was snapshotted from public documentation and marketing pages for this research and demo project. `corpus/manifest.json` records the source URL, fetch timestamp, and sha256 for every file.
